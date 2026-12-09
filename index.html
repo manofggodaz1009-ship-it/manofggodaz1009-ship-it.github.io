@@ -1,0 +1,2515 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="description" content="Free Online QR Code Generator & Live Scanner in Tamil and 30 Languages - Create UPI Payment QR, Royal Gradient Posters, YouTube & Business QR Codes instantly.">
+<meta name="google-adsense-account" content="ca-pub-1591295514557246">
+<link rel="canonical" href="https://qrcodegeneratorfreet.netlify.app/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1591295514557246"
+     crossorigin="anonymous"></script>
+<title>கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries — அதிகாரப்பூர்வ QR Studio Pro v6</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+<style>
+  :root {
+    --bg-main: #090d16;
+    --bg-card: #111827;
+    --bg-elevated: #1e293b;
+    --border-subtle: rgba(255, 255, 255, 0.1);
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --accent-primary: #6366f1;
+    --accent-secondary: #06b6d4;
+    --accent-glow: rgba(99, 102, 241, 0.4);
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    padding-bottom: 84px;
+  }
+
+  /* Header */
+  header {
+    background: rgba(17, 24, 39, 0.92);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 18px;
+    box-shadow: 0 4px 15px var(--accent-glow);
+  }
+  .brand-title {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .brand-sub {
+    font-size: 10.5px;
+    color: var(--accent-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .lang-select-header {
+    background: var(--bg-elevated);
+    border: 1px solid rgba(6, 182, 212, 0.4);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    max-width: 155px;
+  }
+  .about-header-btn {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(6, 182, 212, 0.25));
+    border: 1px solid rgba(99, 102, 241, 0.5);
+    color: #e0e7ff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s;
+  }
+  .about-header-btn:hover {
+    background: var(--accent-primary);
+    color: #fff;
+  }
+
+  /* Main Views */
+  main {
+    flex: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 18px;
+  }
+  .tab-view {
+    display: none;
+  }
+  .tab-view.active {
+    display: block;
+  }
+
+  /* Cards & Panels */
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+  .card-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* About Us & Org Cards */
+  .about-hero {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(6, 182, 212, 0.14));
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    border-radius: 22px;
+    padding: 30px 24px;
+    text-align: center;
+    margin-bottom: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+  }
+  .about-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    font-weight: 900;
+    color: #fff;
+    margin: 0 auto 14px auto;
+    box-shadow: 0 10px 25px var(--accent-glow);
+  }
+  .clickable-creator-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 21px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(6, 182, 212, 0.4);
+    margin: 8px 0 4px 0;
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+  .clickable-creator-link:hover {
+    background: rgba(6, 182, 212, 0.2);
+    transform: translateY(-2px);
+  }
+  .email-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--accent-primary), #4f46e5);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    font-size: 14.5px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px var(--accent-glow);
+  }
+  .youtube-banner-card {
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.18), rgba(15, 23, 42, 0.95));
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    border-radius: 18px;
+    padding: 22px 18px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .yt-btn {
+    background: #dc2626;
+    color: #fff;
+    padding: 13px 26px;
+    border-radius: 30px;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(220, 38, 38, 0.45);
+  }
+  .org-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+    margin-top: 12px;
+  }
+  .org-feature-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 14px;
+    padding: 16px;
+    text-align: left;
+  }
+  .org-feature-card h4 {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--accent-secondary);
+    margin-bottom: 6px;
+  }
+  .org-feature-card p {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* Scanner Section */
+  .scanner-box {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #000;
+    border: 2px solid rgba(99, 102, 241, 0.5);
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #scannerVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .scan-laser {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--accent-secondary), #fff, var(--accent-secondary), transparent);
+    box-shadow: 0 0 15px var(--accent-secondary);
+    animation: laserMove 2.4s infinite ease-in-out;
+    pointer-events: none;
+  }
+  @keyframes laserMove {
+    0%, 100% { top: 12%; }
+    50% { top: 88%; }
+  }
+  .scan-corners {
+    position: absolute;
+    inset: 24px;
+    border: 2px dashed rgba(255,255,255,0.25);
+    border-radius: 16px;
+    pointer-events: none;
+  }
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 16px;
+  }
+  .btn {
+    padding: 11px 18px;
+    border-radius: 12px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent-primary), #4f46e5);
+    color: #fff;
+    box-shadow: 0 4px 15px var(--accent-glow);
+  }
+  .btn-primary:hover { transform: translateY(-1px); }
+  .btn-secondary {
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+  }
+  .btn-accent {
+    background: linear-gradient(135deg, #06b6d4, #0284c7);
+    color: #fff;
+  }
+  .btn-danger {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+  }
+
+  /* Generator Grid */
+  .gen-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 20px;
+  }
+  @media (max-width: 860px) {
+    .gen-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Form Controls */
+  label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    margin-top: 12px;
+  }
+  input[type="text"], input[type="number"], input[type="url"], input[type="email"], textarea, select {
+    width: 100%;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    color: #fff;
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  input:focus, textarea:focus, select:focus {
+    border-color: var(--accent-secondary);
+  }
+  textarea {
+    resize: vertical;
+    min-height: 85px;
+  }
+
+  /* Category Selector Pill Grid */
+  .cat-search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .cat-chips {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .cat-chip {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .cat-chip.active {
+    background: var(--accent-primary);
+    color: #fff;
+    border-color: var(--accent-primary);
+  }
+
+  /* Hex Code & AI Assistant Bar */
+  .hex-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .hex-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 6px 10px;
+  }
+  .hex-input-wrap input[type="color"] {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+  }
+  .hex-input-wrap input[type="text"] {
+    border: none;
+    background: transparent;
+    padding: 4px;
+    font-family: monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+  }
+
+  .ai-palette-box {
+    margin-top: 14px;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.12), rgba(6, 182, 212, 0.12));
+    border: 1px solid rgba(99, 102, 241, 0.35);
+    border-radius: 14px;
+    padding: 14px;
+  }
+  .ai-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .ai-swatch-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .swatch-dots {
+    display: flex;
+  }
+  .swatch-dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+  }
+
+  /* ULTRA-PREMIUM QR CARD PREVIEW */
+  .preview-sticky {
+    position: sticky;
+    top: 82px;
+  }
+  .qr-poster-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    background: repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 20px 20px;
+    border-radius: 18px;
+    border: 1px solid var(--border-subtle);
+  }
+  #qrPosterCard {
+    width: 100%;
+    max-width: 420px;
+    background-color: #ffffff;
+    color: #0f172a;
+    border-radius: 24px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  /* Animated QR Card Effects */
+  #qrPosterCard.anim-pulse {
+    animation: cardPulse 2.8s infinite ease-in-out;
+  }
+  @keyframes cardPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.6), 0 20px 40px rgba(0,0,0,0.5); }
+    50% { box-shadow: 0 0 0 14px rgba(99, 102, 241, 0), 0 20px 40px rgba(0,0,0,0.5); }
+  }
+  #qrPosterCard.anim-shimmer::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 45%;
+    height: 200%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+    transform: rotate(25deg);
+    animation: shimmerSweep 3.2s infinite;
+    pointer-events: none;
+  }
+  @keyframes shimmerSweep {
+    0% { left: -60%; }
+    100% { left: 140%; }
+  }
+  #qrPosterCard.anim-float {
+    animation: cardFloat 3.5s infinite ease-in-out;
+  }
+  @keyframes cardFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-7px); }
+  }
+  #qrPosterCard.anim-neon {
+    border: 3px solid #06b6d4;
+    animation: neonGlow 2s infinite alternate;
+  }
+  @keyframes neonGlow {
+    from { box-shadow: 0 0 10px #06b6d4, 0 0 20px #6366f1; }
+    to { box-shadow: 0 0 24px #06b6d4, 0 0 42px #6366f1; }
+  }
+
+  .poster-top-logo-area {
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  #posterLogoImg {
+    max-width: 100%;
+    width: 240px;
+    max-height: 220px;
+    object-fit: contain;
+    border-radius: 16px;
+    display: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  }
+  .default-top-badge {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    padding: 8px 16px;
+    border-radius: 12px;
+    background: rgba(99, 102, 241, 0.1);
+  }
+
+  .poster-middle-qr-area {
+    padding: 16px;
+    border-radius: 20px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  #qrcodeContainer canvas, #qrcodeContainer img {
+    display: block !important;
+    border-radius: 8px;
+  }
+
+  .poster-bottom-text-area {
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 2px dashed rgba(128, 128, 128, 0.3);
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    line-height: 1.55;
+  }
+  #posterBottomTitle {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+  #posterBottomBody {
+    font-size: 14.5px;
+    font-weight: 500;
+    opacity: 0.92;
+  }
+  .dynamic-tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: rgba(6, 182, 212, 0.15);
+    color: #0284c7;
+  }
+
+  .setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .setting-row:last-child { border-bottom: none; }
+  .setting-info h4 { font-size: 14.5px; font-weight: 600; color: #fff; }
+  .setting-info p { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 26px;
+    flex-shrink: 0;
+  }
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #334155;
+    transition: .3s;
+    border-radius: 34px;
+  }
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .3s;
+    border-radius: 50%;
+  }
+  input:checked + .slider { background-color: var(--accent-primary); }
+  input:checked + .slider:before { transform: translateX(22px); }
+
+  #posterLogoImg.circle-crop {
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 5px solid #fbbf24;
+    box-shadow: 0 0 28px rgba(251, 191, 36, 0.55);
+  }
+  .qr-card-frame {
+    padding: 18px;
+    border-radius: 22px;
+    transition: all 0.25s ease;
+  }
+  .qr-card-frame.royal-framed {
+    border: 3px solid #fbbf24;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+  }
+  .poster-ornate-border {
+    position: absolute;
+    inset: 12px;
+    border: 2px solid rgba(251, 191, 36, 0.65);
+    border-radius: 16px;
+    pointer-events: none;
+  }
+  .poster-light-rays {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140%;
+    height: 280px;
+    background: radial-gradient(ellipse at top, rgba(253, 224, 71, 0.28) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .poster-ribbon-pill {
+    display: inline-block;
+    padding: 5px 16px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 800;
+    margin-bottom: 14px;
+    letter-spacing: 0.4px;
+  }
+  .grad-swatch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 6px;
+  }
+
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 72px;
+    background: rgba(15, 23, 42, 0.95);
+    border-top: 1px solid var(--border-subtle);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    z-index: 500;
+  }
+  .nav-item {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .nav-item svg {
+    width: 24px;
+    height: 24px;
+  }
+  .nav-item.active {
+    color: var(--accent-secondary);
+  }
+  .nav-item.active svg {
+    filter: drop-shadow(0 0 8px rgba(6, 182, 212, 0.6));
+  }
+
+  .history-item {
+    background: var(--bg-elevated);
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--border-subtle);
+  }
+  .history-text {
+    font-size: 13px;
+    word-break: break-all;
+  }
+  .toast {
+    position: fixed;
+    top: 76px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #10b981;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 13.5px;
+    font-weight: 600;
+    z-index: 9999;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    display: none;
+  }
+
+  .feedback-btn {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: #ffffff;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.35);
+    transition: transform 0.2s ease;
+  }
+  .feedback-btn:hover {
+    transform: translateY(-2px);
+  }
+  #feedbackModal {
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 9, 19, 0.85);
+    z-index: 9500;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+  }
+  #feedbackModal.active {
+    display: flex;
+  }
+  .feedback-modal-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    border-radius: 22px;
+    padding: 24px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.6);
+  }
+  .star-row {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 12px 0 16px 0;
+  }
+  .star-btn {
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    filter: grayscale(100%);
+    transition: transform 0.15s, filter 0.15s;
+  }
+  .star-btn.selected {
+    filter: grayscale(0%);
+    transform: scale(1.18);
+  }
+</style>
+</head>
+<body>
+
+<div id="toast" class="toast">செயல்பாடு முடிந்தது!</div>
+
+<!-- HEADER WITH 30-LANGUAGE SELECTOR & ABOUT US BUTTON -->
+<header>
+  <div class="brand">
+    <div class="brand-icon">QR</div>
+    <div>
+      <div class="brand-title" style="font-size:15.5px; line-height:1.25;">கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries</div>
+      <div class="brand-sub" style="text-transform:none; font-size:11px;">Antony Daniel வழங்கும் அதிகாரப்பூர்வ QR Studio Pro v6</div>
+    </div>
+  </div>
+  <div class="header-actions">
+    <select id="languageSelector" class="lang-select-header" onchange="changeLanguage(this.value)" title="Select Language (30 Languages)"></select>
+    <button class="about-header-btn" onclick="switchTab('tabAbout', 'navSettings')">
+      <span>ℹ️</span>
+      <span data-i18n="aboutUsBtn">எங்களை பற்றி</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- =========================================================
+       TAB 1: QR & BARCODE SCANNER
+       ========================================================= -->
+  <section id="tabScanner" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="card">
+      <div class="card-title">
+        <span data-i18n="scannerHeading">📷 நேரடி QR & Barcode ஸ்கேனர்</span>
+        <span style="font-size:12px; color:var(--accent-secondary);" id="scannerStatusText">தயார் நிலை</span>
+      </div>
+      <div class="scanner-box">
+        <video id="scannerVideo" playsinline></video>
+        <canvas id="scannerCanvas" style="display:none;"></canvas>
+        <div class="scan-corners"></div>
+        <div class="scan-laser" id="scanLaser" style="display:none;"></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn-primary" onclick="startCameraScanner()" data-i18n="startScanBtn">▶ கேமரா ஸ்கேன் தொடங்கு</button>
+        <button class="btn btn-danger" onclick="stopCameraScanner()" data-i18n="stopScanBtn">⏹ நிறுத்து</button>
+        <label class="btn btn-secondary" style="margin:0; cursor:pointer;">
+          <span data-i18n="galleryScanBtn">🖼️ கேலரி படத்திலிருந்து ஸ்கேன்</span>
+          <input type="file" accept="image/*" style="display:none;" onchange="scanFromImageFile(event)">
+        </label>
+      </div>
+
+      <div id="scanResultBox" style="display:none; margin-top:18px; background:var(--bg-elevated); padding:16px; border-radius:14px; border:1px solid var(--accent-secondary);">
+        <div style="font-size:12px; color:var(--accent-secondary); font-weight:700; margin-bottom:6px;" data-i18n="scannedResultLabel">ஸ்கேன் செய்யப்பட்ட தகவல்:</div>
+        <div id="scanResultText" style="font-size:15px; word-break:break-all; margin-bottom:12px;"></div>
+        <div class="btn-row" style="justify-content:flex-start; margin-top:0;">
+          <button class="btn btn-accent" onclick="copyScanResult()">📋 Copy</button>
+          <button class="btn btn-primary" id="openScanUrlBtn" style="display:none;" onclick="openScannedUrl()">🌐 Open URL</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="scanHistoryCard">
+      <div class="card-title">
+        <span data-i18n="historyHeading">🕒 ஸ்கேன் வரலாறு (Scan History)</span>
+        <button class="btn btn-danger" style="padding:5px 10px; font-size:12px;" onclick="clearScanHistory()">Clear</button>
+      </div>
+      <div id="scanHistoryList">
+        <p style="font-size:13px; color:var(--text-secondary);">இதுவரை எதுவும் ஸ்கேன் செய்யப்படவில்லை.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 2: 250 CATEGORIES ULTRA QR GENERATOR
+       ========================================================= -->
+  <section id="tabGenerator" class="tab-view active" role="tabpanel" aria-hidden="false">
+    <div class="gen-layout">
+      <!-- LEFT CONTROLS -->
+      <div>
+        <div class="card">
+          <div class="card-title">
+            <span data-i18n="generatorHeading">⚡ 250 கேட்டகிரி QR ஜெனரேட்டர்</span>
+            <span style="font-size:12px; color:var(--success);" id="catCountBadge">250 Categories</span>
+          </div>
+
+          <div class="cat-search-bar">
+            <input type="text" id="categorySearchInput" placeholder="🔍 250 கேட்டகிரிகளில் தேடுக (UPI, Wi-Fi, Ministry, Shop, Event...)" oninput="filterCategories()">
+          </div>
+          <div class="cat-chips" id="groupFilterChips"></div>
+
+          <label data-i18n="selectCategoryLabel">தேர்ந்தெடுக்கப்பட்ட கேட்டகிரி (250 Categories):</label>
+          <select id="categorySelect" onchange="onCategoryChange()"></select>
+
+          <label id="dynamicField1Label">முதன்மைத் தகவல் / இணைப்பு / UPI ID:</label>
+          <input type="text" id="qrDataInput" value="https://www.youtube.com/results?search_query=%E0%AE%95%E0%AE%BF%E0%AE%B1%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B5%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AF%8D+%E0%AE%A8%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%A9+%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88+Ministries" placeholder="உங்கள் தகவலை உள்ளிடவும்..." oninput="generateQRPoster()">
+
+          <div id="extraFieldsContainer"></div>
+
+          <!-- Dynamic QR Mode -->
+          <div style="margin-top:14px; padding:12px; background:var(--bg-elevated); border-radius:12px; display:flex; align-items:center; justify-content:space-between;">
+            <div>
+              <div style="font-size:13.5px; font-weight:700; color:#fff;" data-i18n="dynamicModeTitle">🔄 டைனமிக் குறியீடு (Dynamic QR Mode)</div>
+              <div style="font-size:11.5px; color:var(--text-secondary);">Smart Redirect ID & Live Tracking Tag</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="dynamicQrToggle" checked onchange="generateQRPoster()">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- TOP LARGE CRYSTAL-CLEAR LOGO / PHOTO UPLOAD -->
+        <div class="card">
+          <div class="card-title">
+            <span data-i18n="topLogoHeading">🖼️ மேல் பகுதி பெரிய & தெளிவான லோகோ / போட்டோ</span>
+            <span style="font-size:11px; color:var(--accent-secondary);">Disturbance-Free Top Header</span>
+          </div>
+          <p style="font-size:12.5px; color:var(--text-secondary); margin-bottom:10px;">
+            QR கோட்டின் நடுவில் எந்தத் தடையும் இல்லாமல், மேலே மிகத் தெளிவாகவும் பெரிதாகவும் உங்கள் லோகோ அல்லது போட்டோவைப் பதிவேற்றலாம்.
+          </p>
+          <div class="btn-row" style="justify-content:flex-start;">
+            <label class="btn btn-primary" style="margin:0; cursor:pointer;">
+              <span data-i18n="uploadPhotoBtn">📤 லோகோ / போட்டோ பதிவேற்று (HD Clear)</span>
+              <input type="file" id="logoUploadInput" accept="image/*" style="display:none;" onchange="handleLogoUpload(event)">
+            </label>
+            <button class="btn btn-danger" onclick="removeUploadedLogo()">✖ Remove</button>
+          </div>
+
+          <div style="margin-top:12px; padding:10px 12px; background:var(--bg-elevated); border-radius:12px; display:flex; align-items:center; justify-content:space-between;">
+            <div>
+              <div style="font-size:13px; font-weight:700; color:#fbbf24;">⭕ வட்ட வடிவ லோகோ + தங்க வளையம் (Circle Crop & Gold Ring)</div>
+              <div style="font-size:11px; color:var(--text-secondary);">படத்தை வட்டமாக வெட்டி சுற்றிலும் தங்க பார்டர் அமைக்கும்</div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="circleCropLogoToggle" checked onchange="updateLogoSize()">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <label>படத்தின் அளவு (Logo / Photo Size):</label>
+          <input type="range" id="logoSizeSlider" min="120" max="360" value="250" style="width:100%; accent-color:var(--accent-secondary);" oninput="updateLogoSize()">
+
+          <label>மேல் தலைப்பு உரை (Top Header Text):</label>
+          <input type="text" id="topHeaderInput" value="கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries" oninput="generateQRPoster()">
+        </div>
+
+        <!-- BOTTOM UNLIMITED TEXT BANNER -->
+        <div class="card">
+          <div class="card-title">
+            <span data-i18n="bottomBannerHeading">📝 கீழ் பகுதி வரம்பற்ற உரை (Bottom Unlimited Text)</span>
+          </div>
+          <label>கீழ் பேனர் தலைப்பு (Banner Heading):</label>
+          <input type="text" id="bottomTitleInput" value="ஸ்கேன் செய்து எமது YouTube சேனலுடன் இணையுங்கள்" oninput="generateQRPoster()">
+
+          <label>விளக்க உரை (எவ்வளவு வரிகள் வேண்டுமானாலும் எழுதலாம்):</label>
+          <textarea id="bottomTextInput" rows="4" placeholder="உங்கள் முகவரி, போன் நம்பர், குறிப்புகள் என எவ்வளவு டெக்ஸ்ட் வேண்டுமானாலும் இங்கே எழுதுங்கள்..." oninput="generateQRPoster()">கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries
+நம்பிக்கையின் செய்திகள் மற்றும் ஆசீர்வாதமான பாடல்களுக்கு எமது YouTube சேனலை Subscribe செய்யுங்கள்.</textarea>
+        </div>
+
+        <!-- HEX CODE FOREGROUND & BACKGROUND + AI SUGGESTIONS -->
+        <div class="card">
+          <div class="card-title">
+            <span data-i18n="hexAiHeading">🎨 முன்னணி & பின்னணி Hex Code + AI பரிந்துரை</span>
+          </div>
+
+          <div class="hex-grid">
+            <div>
+              <label>முன்னணி நிறம் (Foreground Hex):</label>
+              <div class="hex-input-wrap">
+                <input type="color" id="fgColorPicker" value="#0f172a" oninput="syncHexFromPicker('fg')">
+                <input type="text" id="fgHexInput" value="#0F172A" maxlength="7" oninput="syncPickerFromHex('fg')">
+              </div>
+            </div>
+            <div>
+              <label>பின்னணி நிறம் (Background Hex):</label>
+              <div class="hex-input-wrap">
+                <input type="color" id="bgColorPicker" value="#ffffff" oninput="syncHexFromPicker('bg')">
+                <input type="text" id="bgHexInput" value="#FFFFFF" maxlength="7" oninput="syncPickerFromHex('bg')">
+              </div>
+            </div>
+          </div>
+
+          <!-- MULTI-COLOR POSTER GRADIENT STUDIO -->
+          <div style="margin-top:16px; padding:14px; background:linear-gradient(135deg, rgba(251,191,36,0.12), rgba(76,17,48,0.22)); border:1px solid rgba(251,191,36,0.4); border-radius:14px;">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+              <div>
+                <div style="font-size:13.5px; font-weight:800; color:#fbbf24;">🌈 பல வண்ண கிரேடியன்ட் போஸ்டர் பின்னணி (Multi-Color Gradient Poster)</div>
+                <div style="font-size:11.5px; color:var(--text-secondary);">ஒரே கலர் இல்லாமல் 3 வண்ண கிரேடியன்ட் + தங்க பார்டர் & ஒளிக்கதிர்கள்</div>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="enableGradientPoster" checked onchange="generateQRPoster()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div id="gradientControlsBox" style="margin-top:12px;">
+              <label style="margin-top:4px;">விரைவு ராயல் தீம்கள் (Quick Royal Gradient Themes):</label>
+              <select id="posterGradientPreset" onchange="applyPosterGradientPreset()">
+                <option value="royal">👑 Royal Navy, Indigo & Maroon (ராஜரீக நீலம் & மெரூன்)</option>
+                <option value="celestial">🌌 Celestial Purple, Teal & Midnight (ஊதா & மயில் நீலம்)</option>
+                <option value="emerald">🌿 Deep Emerald & Golden Glow (அடர் பச்சை & தங்கம்)</option>
+                <option value="crimson">🔥 Divine Crimson & Dark Violet (அடர் சிவப்பு & ஊதா)</option>
+                <option value="custom">🎨 Custom 3-Color Gradient (கீழே உள்ள 3 கலர்கள்)</option>
+              </select>
+
+              <div class="grad-swatch-grid">
+                <div>
+                  <label>கிரேடியன்ட் 1:</label>
+                  <div class="hex-input-wrap" style="padding:4px 6px;">
+                    <input type="color" id="gradColor1" value="#0f2547" oninput="syncGradHex(1)">
+                    <input type="text" id="gradHex1" value="#0F2547" maxlength="7" style="font-size:12px;" oninput="syncGradPicker(1)">
+                  </div>
+                </div>
+                <div>
+                  <label>கிரேடியன்ட் 2:</label>
+                  <div class="hex-input-wrap" style="padding:4px 6px;">
+                    <input type="color" id="gradColor2" value="#1e1b4b" oninput="syncGradHex(2)">
+                    <input type="text" id="gradHex2" value="#1E1B4B" maxlength="7" style="font-size:12px;" oninput="syncGradPicker(2)">
+                  </div>
+                </div>
+                <div>
+                  <label>கிரேடியன்ட் 3:</label>
+                  <div class="hex-input-wrap" style="padding:4px 6px;">
+                    <input type="color" id="gradColor3" value="#4c1130" oninput="syncGradHex(3)">
+                    <input type="text" id="gradHex3" value="#4C1130" maxlength="7" style="font-size:12px;" oninput="syncGradPicker(3)">
+                  </div>
+                </div>
+              </div>
+
+              <div class="hex-grid" style="margin-top:8px;">
+                <div>
+                  <label>தலைப்பு & தங்க நிறம் (Title & Gold Accent):</label>
+                  <div class="hex-input-wrap">
+                    <input type="color" id="posterAccentPicker" value="#fbbf24" oninput="syncAccentHex()">
+                    <input type="text" id="posterAccentHex" value="#FBBF24" maxlength="7" oninput="syncAccentPicker()">
+                  </div>
+                </div>
+                <div>
+                  <label>உப-வாசக நிறம் (Subtitle Text Color):</label>
+                  <div class="hex-input-wrap">
+                    <input type="color" id="posterSubTextPicker" value="#ffffff" oninput="syncSubTextHex()">
+                    <input type="text" id="posterSubTextHex" value="#FFFFFF" maxlength="7" oninput="syncSubTextPicker()">
+                  </div>
+                </div>
+              </div>
+
+              <label>ரிப்பன் அழைப்பு வாசகம் (Ribbon Call-To-Action):</label>
+              <input type="text" id="posterRibbonInput" value="எங்களுடன் இணையுங்கள் • SCAN TO CONNECT WITH US" oninput="generateQRPoster()">
+
+              <div style="margin-top:10px; display:flex; align-items:center; justify-content:space-between;">
+                <span style="font-size:12.5px; color:#cbd5e1;">✨ மேல் ஒளிக்கதிர்கள் & தங்க அலங்கார பார்டர் (Rays & Gold Border)</span>
+                <label class="switch">
+                  <input type="checkbox" id="showOrnateRays" checked onchange="generateQRPoster()">
+                  <span class="slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI COLOR & DESIGN SUGGESTION ENGINE -->
+          <div class="ai-palette-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <span style="font-size:13px; font-weight:700; color:#c7d2fe;">✨ AI வண்ணக் குறியீடுகள் (AI Hex Code Generator)</span>
+              <button class="btn btn-accent" style="padding:6px 12px; font-size:12px;" onclick="generateAIPalette()">🎲 புதிய AI குறியீடு பெறு</button>
+            </div>
+            <p id="aiSuggestionReason" style="font-size:12px; color:var(--text-secondary); margin-top:6px;">
+              AI பரிந்துரை: அதிகபட்ச ஸ்கேன் துல்லியத்திற்காக உயர்தர Contrast வண்ணங்களைத் தேர்ந்தெடுக்கவும்.
+            </p>
+            <div class="ai-presets" id="aiPresetsContainer"></div>
+          </div>
+
+          <label>அனிமேஷன் விளைவு (Premium Animated QR Style):</label>
+          <select id="animationSelect" onchange="applyPosterAnimation()">
+            <option value="anim-shimmer">✨ Premium Glass Shimmer (ஒளி அலை)</option>
+            <option value="anim-pulse">💫 Royal Pulse Glow (துடிப்பு ஒளி)</option>
+            <option value="anim-neon">⚡ Cyber Neon Border (நியான் ஒளி)</option>
+            <option value="anim-float">🌊 Smooth Floating Card (மிதக்கும் அட்டை)</option>
+            <option value="none">⏹ அனிமேஷன் இல்லை (Static)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- RIGHT LIVE ULTRA PREMIUM PREVIEW -->
+      <div class="preview-sticky">
+        <div class="card">
+          <div class="card-title">
+            <span data-i18n="livePreviewHeading">💎 நேரடி அல்டிமேட் பிரிவியூ (Live Preview)</span>
+            <span style="font-size:11px; color:var(--warning);">100% Disturbance-Free QR</span>
+          </div>
+
+          <div class="qr-poster-wrapper">
+            <div id="qrPosterCard" class="anim-shimmer">
+              <div class="poster-light-rays" id="posterRaysPreview"></div>
+              <div class="poster-ornate-border" id="posterBorderPreview"></div>
+
+              <!-- 1. TOP LARGE LOGO / PHOTO -->
+              <div class="poster-top-logo-area" id="posterTopArea" style="position:relative; z-index:2;">
+                <img id="posterLogoImg" class="circle-crop" alt="Uploaded HD Logo">
+                <div class="default-top-badge" id="posterTopText">கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries</div>
+              </div>
+
+              <div class="poster-ribbon-pill" id="posterRibbonPreview" style="position:relative; z-index:2;">எங்களுடன் இணையுங்கள் • SCAN TO CONNECT WITH US</div>
+
+              <!-- 2. MIDDLE 100% CLEAN UNOBSTRUCTED QR -->
+              <div class="poster-middle-qr-area qr-card-frame royal-framed" id="qrCardFrameBox" style="position:relative; z-index:2;">
+                <div id="qrcodeContainer"></div>
+              </div>
+
+              <!-- 3. BOTTOM UNLIMITED EXPANDING TEXT -->
+              <div class="poster-bottom-text-area" id="posterBottomArea" style="position:relative; z-index:2;">
+                <div id="posterBottomTitle">ஸ்கேன் செய்து எமது YouTube சேனலுடன் இணையுங்கள்</div>
+                <div id="posterBottomBody">கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries</div>
+                <div class="dynamic-tag" id="dynamicBadgePreview">⚡ DYNAMIC QR • ID: #DYN-2026</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CUSTOM FILE NAME INPUT FOR DOWNLOADING QR CODE -->
+          <div style="margin-top:14px; background:var(--bg-elevated); padding:12px; border-radius:12px; border:1px solid rgba(6,182,212,0.35);">
+            <label style="margin-top:0; color:#fbbf24;">📁 டவுன்லோட் செய்யும் QR கோடு ஃபைல் பெயர் (Custom File Name):</label>
+            <div style="display:flex; gap:8px; align-items:center;">
+              <input type="text" id="qrDownloadFileName" value="ChristHopeMinistries-QR" placeholder="QR கோடு பெயரை இங்கே எழுதுங்கள் (எ.கா: Church-Donation-QR)">
+              <span style="font-size:12px; color:var(--text-secondary); font-weight:700;">.png</span>
+            </div>
+          </div>
+
+          <div class="btn-row" style="margin-top:12px;">
+            <button class="btn btn-primary" style="flex:1; justify-content:center;" onclick="downloadHighResPoster()" data-i18n="downloadPngBtn">
+              ⬇️ முழு அட்டையை HD PNG-ஆக பதிவிறக்கு
+            </button>
+            <button class="btn btn-secondary" onclick="downloadPureQrOnly()" title="வெறும் QR கோடை மட்டும் பெயருடன் டவுன்லோட் செய்ய">
+              📥 QR மட்டும் சேமி
+            </button>
+            <button class="btn btn-accent" onclick="downloadAnimatedHTMLCard()" data-i18n="downloadAnimBtn">
+              ✨ அனிமேட்டட் கார்டு சேமி
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 3: SETTINGS & GRANULAR ON/OFF CONTROLS
+       ========================================================= -->
+  <section id="tabSettings" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="card">
+      <div class="card-title">
+        <span>🌐 மொழி & எங்களை பற்றி (30 Languages & About Us)</span>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>செயலி மொழி (App Language — 30 இந்திய & உலக மொழிகள்)</h4>
+          <p>தமிழ், ஆங்கிலம், இந்தி, மலையாளம், தெலுங்கு, கன்னடம் உள்ளிட்ட 30 மொழிகள்</p>
+        </div>
+        <select id="settingsLangSelect" style="max-width:190px;" onchange="changeLanguage(this.value)"></select>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>எங்களை பற்றி (About Us — நிறுவனம் & ஊழிய விவரங்கள்)</h4>
+          <p>Antony Daniel (அந்தோணி டேனியல்) & கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries</p>
+        </div>
+        <button class="btn btn-primary" onclick="switchTab('tabAbout', 'navSettings')">ℹ️ திறக்கவும் (Open About Us)</button>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>உங்கள் கருத்துக்களை தெரிவிக்கவும் & நேரடித் தொடர்பு (Feedback & Contact)</h4>
+          <p>இந்தச் செயலி குறித்த உங்கள் மேலான கருத்துக்கள் மற்றும் ஆலோசனைகளை நேரடியாக எங்களுக்கு அனுப்புங்கள்</p>
+        </div>
+        <button class="feedback-btn" style="padding:10px 18px; font-size:13px;" onclick="openFeedbackModal()">💬 உங்கள் கருத்துக்களை தெரிவிக்கவும்</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>🎛️ அட்டை & ஸ்கேனர் அமைப்புகள் (Display & Scanner Controls)</span>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>மேல் லோகோ & தலைப்பு (Show Top Logo & Header)</h4>
+          <p>QR அட்டையின் மேல் பகுதியில் லோகோ மற்றும் தலைப்பைக் காண்பி</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleTopLogo" checked onchange="applyVisibilityToggles()">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>கீழ் விளக்க உரை (Show Bottom Text Banner)</h4>
+          <p>QR அட்டையின் கீழ் பகுதியில் விளக்க உரையைக் காண்பி</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleBottomBanner" checked onchange="applyVisibilityToggles()">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>ஸ்கேன் வரலாற்றைச் சேமி (Save Scan History)</h4>
+          <p>ஸ்கேன் செய்யப்படும் தகவல்களை உள்ளூர்ச் சாதனத்தில் சேமி</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleSaveHistory" checked onchange="saveAllSettings()">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>பாதுகாப்பான இணைய இணைப்பு எச்சரிக்கை (Safe URL Confirmation)</h4>
+          <p>வெளிப்புற இணையதளங்களைத் திறக்கும் முன் உறுதிப்படுத்தல் கேள்</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleSafeUrl" checked onchange="saveAllSettings()">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>🛡️ தனியுரிமைக் கொள்கை, விதிமுறைகள் & Google AdMob / AdSense பாதுகாப்பு</span>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>📜 தனியுரிமைக் கொள்கை (Comprehensive Privacy Policy)</h4>
+          <p>Google AdMob, Google AdSense, GDPR, CCPA & இந்திய IT சட்டங்களுக்கு ஏற்ற முழுமையான தனியுரிமைக் கொள்கை</p>
+        </div>
+        <button class="btn btn-primary" onclick="switchTab('tabPrivacy', 'navSettings')">📜 படிக்கவும் (View Privacy Policy)</button>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>⚖️ பயன்பாட்டு விதிமுறைகள் (Terms & Conditions)</h4>
+          <p>சேவை விதிமுறைகள், QR பயன்பாட்டு வழிகாட்டுதல்கள் மற்றும் பொறுப்புத் துறப்பு</p>
+        </div>
+        <button class="btn btn-secondary" onclick="switchTab('tabTerms', 'navSettings')">⚖️ விதிமுறைகள் (Terms)</button>
+      </div>
+      <div class="setting-row">
+        <div class="setting-info">
+          <h4>🍪 குக்கீகள் & விளம்பரத் தேர்வுகள் (AdMob / AdSense Consent)</h4>
+          <p>தனிப்பயனாக்கப்பட்ட விளம்பரங்கள் (Personalized Ads) அனுமதி நிலை</p>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggleAdConsent" checked onchange="saveAdConsent()">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TAB 4: BATCH MULTI-QR GENERATOR
+       ========================================================= -->
+  <section id="tabBatch" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="card">
+      <div class="card-title">
+        <span>📦 மொத்த QR கோடு உருவாக்கி (Batch QR Generator)</span>
+        <span style="font-size:12px; color:var(--accent-secondary);">ஒரே நேரத்தில் 20 QR கோடுகள் வரை</span>
+      </div>
+      <p style="font-size:13px; color:var(--text-secondary); margin-bottom:10px;">
+        ஒவ்வொரு வரியிலும் ஒரு இணைய இணைப்பு, பெயர் அல்லது தகவலை உள்ளிடவும்:
+      </p>
+      <textarea id="batchInput" rows="5" placeholder="கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries&#10;Antony Daniel&#10;நம்பிக்கையின் செய்திகள்"></textarea>
+      <div class="btn-row" style="justify-content:flex-start;">
+        <button class="btn btn-primary" onclick="makeBatchQR()">⚡ அனைத்து QR கோடுகளையும் உருவாக்கு</button>
+        <button class="btn btn-danger" onclick="clearBatchQR()">🗑️ Clear</button>
+      </div>
+      <div id="batchGrid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:14px; margin-top:18px;"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEDICATED PAGE: ABOUT US
+       ========================================================= -->
+  <section id="tabAbout" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="about-hero">
+      <div class="about-avatar">AD</div>
+      <h2 style="font-size:22px; font-weight:800; color:#fff; margin-bottom:6px;">
+        கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries
+      </h2>
+      <p style="font-size:13.5px; color:var(--accent-secondary); font-weight:600; margin-bottom:10px;">
+        அதிகாரப்பூர்வ டிஜிட்டல் ஊழியம் &amp; QR Studio Pro தளம்
+      </p>
+
+      <div style="margin: 10px 0 6px 0;">
+        <a href="mailto:manofggodaz1009@gmail.com?subject=Christ%20Hope%20Ministries%20QR%20Studio%20Pro%20-%20Contact" class="clickable-creator-link">
+          <span>Antony Daniel (அந்தோணி டேனியல்)</span>
+          <span style="font-size:15px;">✉️</span>
+        </a>
+      </div>
+
+      <p style="font-size:13.5px; color:#cbd5e1; margin-bottom:16px;">
+        அதிகாரப்பூர்வ மின்னஞ்சல் (Official Email): <a href="mailto:manofggodaz1009@gmail.com" style="color:var(--accent-secondary); font-weight:700; text-decoration:underline;">manofggodaz1009@gmail.com</a>
+      </p>
+
+      <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-bottom:8px;">
+        <a href="mailto:manofggodaz1009@gmail.com?subject=Feedback%20-%20Christ%20Hope%20Ministries%20QR%20Studio%20Pro" class="email-cta">
+          <span>✉️</span>
+          <span>நேரடி மின்னஞ்சல் அனுப்பவும் (manofggodaz1009@gmail.com)</span>
+        </a>
+        <button class="feedback-btn" onclick="openFeedbackModal()">
+          <span>💬</span>
+          <span data-i18n="shareFeedbackBtn">உங்கள் கருத்துக்களை தெரிவிக்கவும்</span>
+        </button>
+      </div>
+
+      <div class="youtube-banner-card">
+        <p style="font-size:14px; font-weight:700; color:#fca5a5;">
+          📺 நம்பிக்கையின் செய்திகள் மற்றும் ஆசீர்வாதமான பாடல்களுக்கு எமது YouTube சேனலைப் பாருங்கள்:
+        </p>
+        <a href="https://www.youtube.com/results?search_query=%E0%AE%95%E0%AE%BF%E0%AE%B1%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B5%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B3%E0%AF%8D+%E0%AE%A8%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%A9+%E0%AE%B5%E0%AE%BE%E0%AE%B4%E0%AF%8D%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%88+Ministries" target="_blank" rel="noopener noreferrer" class="yt-btn">
+          <span>▶</span>
+          <span data-i18n="watchYoutubeBtn">யூடியூபில் எங்களை பார்க்கவும் (Watch Us on YouTube)</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <span>🏛️ எமது நிறுவனம் & செயலியின் அமைப்பு (About Our Organization & App System)</span>
+      </div>
+      <div class="org-grid">
+        <div class="org-feature-card">
+          <h4>🎯 எமது நோக்கம் (Our Mission)</h4>
+          <p>தொழில்நுட்பத்தை அனைவருக்கும் எளிமையாக்கி, எந்த வித இடையூறுமின்றி அதிவேக QR ஸ்கேனிங் மற்றும் உயர்தர QR அட்டைகளை உருவாக்கும் வசதியைத் தாய்மொழியான தமிழ் உட்பட 30 மொழிகளில் வழங்குவதே எமது முதன்மை நோக்கமாகும்.</p>
+        </div>
+        <div class="org-feature-card">
+          <h4>🖼️ 3-அடுக்கு பிரீமியம் QR வடிவமைப்பு</h4>
+          <p>QR கோட்டின் மையத்தில் லோகோ வைத்து ஸ்கேனிங் தடையை ஏற்படுத்தாமல், மேல் பகுதியில் பெரிய தெளிவான லோகோ/படம், நடுவில் 100% சுத்தமான QR குறியீடு, கீழ் பகுதியில் வரம்பற்ற விளக்க உரை எனத் துல்லியமான கட்டமைப்பில் உருவாக்கப்பட்டுள்ளது.</p>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:18px;">
+        <button class="btn btn-primary" onclick="switchTab('tabGenerator', 'navGenerator')">← முகப்புக்குத் திரும்பு</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEDICATED PAGE: ULTRA-COMPREHENSIVE PRIVACY POLICY (AdMob / AdSense Ready)
+       ========================================================= -->
+  <section id="tabPrivacy" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="card" style="line-height: 1.75; color: #e2e8f0;">
+      <div class="card-title" style="border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+        <span style="font-size: 19px; color: var(--accent-secondary);">📜 தனியுரிமைக் கொள்கை (Privacy Policy) — Google AdMob &amp; AdSense Compliant</span>
+        <button class="btn btn-secondary" onclick="switchTab('tabSettings', 'navSettings')">← செட்டிங்ஸ் திரும்பு</button>
+      </div>
+
+      <div style="background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.35); border-radius: 14px; padding: 14px 16px; margin-bottom: 18px; font-size: 13px;">
+        <strong>நடைமுறைக்கு வரும் தேதி (Effective Date):</strong> டிசம்பர் 8, 2026 (December 8, 2026)<br>
+        <strong>செயலி / இணையதளம் (Application / Website):</strong> கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries — QR Studio Pro (<a href="https://qrcodegeneratorfreet.netlify.app" style="color:#38bdf8;">qrcodegeneratorfreet.netlify.app</a>)<br>
+        <strong>உரிமையாளர் &amp; நிர்வாகி (Owner &amp; Data Controller):</strong> Antony Daniel (அந்தோணி டேனியல்)<br>
+        <strong>அதிகாரப்பூர்வத் தொடர்பு மின்னஞ்சல் (Official Contact Email):</strong> <a href="mailto:manofggodaz1009@gmail.com" style="color: #38bdf8; font-weight: 700;">manofggodaz1009@gmail.com</a>
+      </div>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">1. அறிமுகம் (Introduction &amp; Scope)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        <strong>"கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries — QR Studio Pro"</strong> ("நாங்கள்", "எமது" அல்லது "செயலி") பயனர்களின் தனியுரிமையை (Privacy) மிக உயர்வாக மதிக்கிறது. நீங்கள் எமது இணையதளத்தை (Website) அல்லது ஆண்ட்ராய்டு செயலியை (Android Mobile Application) பயன்படுத்தும்போது, உங்களின் தனிப்பட்ட தகவல்கள் எவ்வாறு சேகரிக்கப்படுகின்றன, பயன்படுத்தப்படுகின்றன, பாதுகாக்கப்படுகின்றன மற்றும் மூன்றாம் தரப்பு விளம்பரச் சேவைகளான <strong>Google AdMob</strong> மற்றும் <strong>Google AdSense</strong> ஆகியவற்றுடன் எவ்வாறு தொடர்பு கொள்கின்றன என்பதை இந்தத் தனியுரிமைக் கொள்கை மிகத் தெளிவாகவும் விரிவாகவும் விளக்குகிறது.
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">2. நாங்கள் சேகரிக்கும் மற்றும் செயலாக்கும் தகவல்கள் (Information We Collect &amp; Process)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 8px;">
+        <strong>அ) உள்ளூர்ச் சாதனச் செயலாக்கம் (100% Local On-Device QR Processing):</strong><br>
+        நீங்கள் உருவாக்கும் QR குறியீடுகள் (UPI ID-கள், இணைய இணைப்புகள், Wi-Fi கடவுச்சொற்கள், vCard தொடர்பு விவரங்கள், உரைகள்) மற்றும் பதிவேற்றும் லோகோக்கள்/புகைப்படங்கள் அனைத்தும் <strong>உங்கள் மொபைல் போன் அல்லது கணினி பிரவுசருக்குள்ளேயே (Client-Side Local Storage)</strong> நேரடியாகச் செயலாக்கப்படுகின்றன. நாங்கள் உங்களின் தனிப்பட்ட QR உள்ளடக்கங்களையோ அல்லது UPI விவரங்களையோ எமது வெளிப்புற சர்வர்களில் சேமிப்பதில்லை.
+      </p>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 8px;">
+        <strong>ஆ) கேமரா &amp; சேமிப்பக அனுமதிகள் (Camera &amp; Storage Permissions):</strong><br>
+        • <strong>கேமரா (Camera):</strong> நேரடி QR குறியீடுகள் மற்றும் பார்கோடுகளை ஸ்கேன் செய்வதற்கு மட்டுமே கேமரா அணுகல் பயன்படுத்தப்படுகிறது. கேமரா காட்சிகள் பதிவு செய்யப்படவோ அல்லது எங்கும் பதிவேற்றப்படவோ மாட்டாது.<br>
+        • <strong>படங்கள் / கேலரி (Media / Gallery Access):</strong> கேலரியில் உள்ள QR படங்களை ஸ்கேன் செய்யவும், நீங்கள் உருவாக்கிய HD QR போஸ்டர்களை உங்கள் சாதனத்தில் பதிவிறக்கம் (Download) செய்யவும் மட்டுமே பயன்படுத்தப்படுகிறது.
+      </p>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        <strong>இ) பயனர் கருத்துக்கள் &amp; மின்னஞ்சல் தொடர்பு (User Feedback &amp; Voluntary Communications):</strong><br>
+        நீங்கள் தானாக முன்வந்து எமது கருத்துப் படிவம் மூலமாகவோ அல்லது <a href="mailto:manofggodaz1009@gmail.com" style="color: #38bdf8;">manofggodaz1009@gmail.com</a> என்ற மின்னஞ்சல் முகவரி மூலமாகவோ எங்களைத் தொடர்பு கொள்ளும்போது, உங்கள் பெயர், மின்னஞ்சல் முகவரி மற்றும் நீங்கள் அனுப்பும் செய்தி ஆகியவை உங்களுக்குப் பதிலளிப்பதற்காகவும் சேவையை மேம்படுத்துவதற்காகவும் மட்டுமே பயன்படுத்தப்படும்.
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">3. Google AdMob &amp; Google AdSense விளம்பரக் கொள்கைகள் (Third-Party Advertising Disclosure)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 10px;">
+        இந்த இலவசச் செயலியையும் இணையதளத்தையும் தொடர்ந்து பராமரிக்கவும் மேம்படுத்தவும் நாங்கள் <strong>Google AdMob</strong> (மொபைல் செயலிகளுக்கு) மற்றும் <strong>Google AdSense</strong> (இணையதளத்திற்கு) ஆகிய கூகுள் விளம்பர நெட்வொர்க்குகளைப் பயன்படுத்துகிறோம். கூகுள் மற்றும் அதன் விளம்பரக் கூட்டாளர்கள் பின்வரும் தொழில்நுட்பங்களைப் பயன்படுத்தலாம்:
+      </p>
+      <ul style="font-size: 13.5px; color: #cbd5e1; padding-left: 20px; margin-bottom: 12px;">
+        <li><strong>விளம்பர அடையாளங்காட்டிகள் (Advertising IDs &amp; Cookies):</strong> பயனர்களுக்குப் பொருத்தமான விளம்பரங்களைக் காட்ட Google Advertising ID (AAID), DoubleClick DART குக்கீகள் மற்றும் சாதன அடையாளங்காட்டிகள் பயன்படுத்தப்படலாம்.</li>
+        <li><strong>சாதன மற்றும் தொழில்நுட்பத் தரவுகள்:</strong> சாதனத்தின் மாடல், இயங்குதளம் (Android/Web), IP முகவரி (பொதுவான இருப்பிடத் தகவலுக்காக), மொழி அமைப்பு, மற்றும் விளம்பரங்களுடனான தொடர்பு (Ad Impressions &amp; Clicks) ஆகியவை தானாகச் சேகரிக்கப்படலாம்.</li>
+        <li><strong>தனிப்பயனாக்கப்பட்ட விளம்பரங்களைக் கட்டுப்படுத்துதல் (Opt-Out of Personalized Ads):</strong> பயனர்கள் எப்போது வேண்டுமானாலும் Google Ads Settings (<a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">adssettings.google.com</a>) வழியாகவோ அல்லது தங்கள் ஆண்ட்ராய்டு போனில் <em>Settings &gt; Google &gt; Ads &gt; Delete advertising ID / Opt out of Ads Personalization</em> மூலமாகவோ தனிப்பயனாக்கப்பட்ட விளம்பரங்களை நிறுத்திக்கொள்ளலாம்.</li>
+        <li>கூகுள் எவ்வாறு தரவுகளைப் பயன்படுத்துகிறது என்பதை அறிய: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" style="color: #38bdf8;">Google Privacy &amp; Terms (Partner Sites)</a>.</li>
+      </ul>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">4. குக்கீகள் மற்றும் உள்ளூர்ச் சேமிப்பகம் (Cookies &amp; LocalStorage)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        நீங்கள் தேர்ந்தெடுக்கும் மொழி (30 மொழிகள்), ஸ்கேன் வரலாறு (Scan History), மற்றும் வண்ணத் தேர்வுகளை (Hex Color Preferences) நினைவில் வைத்துக்கொள்ள எமது தளம் HTML5 <code>localStorage</code> தொழில்நுட்பத்தைப் பயன்படுத்துகிறது. மேலும், Google AdSense மற்றும் AdMob சேவைகள் விளம்பரங்களை வழங்கவும், போலி கிளிக்குகளைத் தடுக்கவும் மூன்றாம் தரப்பு குக்கீகளைப் பயன்படுத்தலாம். உங்கள் பிரவுசர் செட்டிங்ஸ் மூலம் குக்கீகளை நீங்கள் எப்போது வேண்டுமானாலும் அழிக்கலாம் அல்லது முடக்கலாம்.
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">5. குழந்தைகளின் தனியுரிமைப் பாதுகாப்பு (Children's Privacy — COPPA Compliance)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        எமது சேவை 13 வயதுக்குட்பட்ட குழந்தைகளை இலக்காகக் கொண்டதல்ல. 13 வயதுக்குட்பட்ட குழந்தைகளிடமிருந்து நாங்கள் தெரிந்தே எந்தவொரு தனிப்பட்ட தகவலையும் சேகரிப்பதில்லை. ஒரு குழந்தை எங்களுக்குத் தனிப்பட்ட தகவல்களை வழங்கியுள்ளது எனப் பெற்றோர் அல்லது பாதுகாவலர் கண்டறிந்தால், உடனடியாக <a href="mailto:manofggodaz1009@gmail.com" style="color: #38bdf8;">manofggodaz1009@gmail.com</a> என்ற மின்னஞ்சலுக்குத் தெரியப்படுத்தவும்; அத்தகவல்களை நாங்கள் உடனடியாக நீக்கிவிடுவோம்.
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">6. சர்வதேசப் பயனர் உரிமைகள் (GDPR, CCPA &amp; Indian DPDP Act 2023)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        ஐரோப்பிய ஒன்றியம் (GDPR), கலிபோர்னியா (CCPA/CPRA) மற்றும் இந்திய டிஜிட்டல் தனிநபர் தரவுப் பாதுகாப்புச் சட்டம் (Digital Personal Data Protection Act, 2023) ஆகியவற்றின் கீழ் பயனர்களுக்கு உள்ள உரிமைகளை நாங்கள் மதிக்கிறோம்:
+        <br>• உங்கள் தரவுகளை அணுகும் உரிமை (Right to Access) மற்றும் திருத்தும் உரிமை (Right to Rectification).
+        <br>• உங்கள் உள்ளூர் வரலாறு மற்றும் தரவுகளை முழுமையாக அழிக்கும் உரிமை (Right to Erasure / Clear Data).
+        <br>• விளம்பரத் தனிப்பயனாக்கத்திற்கான சம்மதத்தைத் திரும்பப் பெறும் உரிமை (Right to Withdraw Consent).
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">7. தரவுப் பாதுகாப்பு மற்றும் வெளிப்புற இணைப்புகள் (Data Security &amp; External Links)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        எமது தளம் பாதுகாப்பான HTTPS குறியாக்கத் தரநிலைகளுக்கு ஏற்ப வடிவமைக்கப்பட்டுள்ளது. QR குறியீடுகளை ஸ்கேன் செய்யும்போது பயனர்கள் செல்லும் மூன்றாம் தரப்பு இணையதளங்கள் (எ.கா: YouTube, UPI செயலிகள், வெளிப்புற வணிக தளங்கள்) ஆகியவற்றின் உள்ளடக்கத்திற்கோ அல்லது தனியுரிமை நடைமுறைகளுக்கோ நாங்கள் பொறுப்பல்ல.
+      </p>
+
+      <h3 style="color: #fbbf24; font-size: 16px; margin: 18px 0 8px 0;">8. கொள்கை மாற்றங்கள் மற்றும் எங்களைத் தொடர்பு கொள்ள (Changes &amp; Contact Us)</h3>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 16px;">
+        Google AdMob, AdSense கொள்கைகள் அல்லது சட்டத் தேவைகளுக்கு ஏற்ப இந்தத் தனியுரிமைக் கொள்கையை நாங்கள் அவ்வப்போது புதுப்பிக்கலாம். இந்தத் தனியுரிமைக் கொள்கை குறித்து உங்களுக்கு ஏதேனும் கேள்விகள், சந்தேகங்கள் அல்லது கோரிக்கைகள் இருந்தால் கீழ்க்கண்ட முகவரியில் எங்களைத் தொடர்பு கொள்ளவும்:
+        <br><br>
+        <strong>பெயர் (Contact Person):</strong> Antony Daniel (அந்தோணி டேனியல்)<br>
+        <strong>நிறுவனம் (Organization):</strong> கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries<br>
+        <strong>மின்னஞ்சல் (Email):</strong> <a href="mailto:manofggodaz1009@gmail.com" style="color: #38bdf8; font-weight: 700;">manofggodaz1009@gmail.com</a>
+      </p>
+
+      <div class="btn-row" style="justify-content: flex-start;">
+        <button class="btn btn-primary" onclick="switchTab('tabGenerator', 'navGenerator')">← முகப்புக்குத் திரும்பு (Back to Home)</button>
+        <button class="btn btn-secondary" onclick="switchTab('tabTerms', 'navSettings')">⚖️ பயன்பாட்டு விதிமுறைகள் (Terms)</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       DEDICATED PAGE: TERMS & CONDITIONS
+       ========================================================= -->
+  <section id="tabTerms" class="tab-view" role="tabpanel" aria-hidden="true">
+    <div class="card" style="line-height: 1.75; color: #e2e8f0;">
+      <div class="card-title" style="border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+        <span style="font-size: 19px; color: var(--accent-secondary);">⚖️ பயன்பாட்டு விதிமுறைகள் (Terms &amp; Conditions)</span>
+        <button class="btn btn-secondary" onclick="switchTab('tabSettings', 'navSettings')">← செட்டிங்ஸ் திரும்பு</button>
+      </div>
+
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        <strong>1. விதிமுறைகளை ஏற்றுக்கொள்ளுதல்:</strong> "கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries — QR Studio Pro" இணையதளம் மற்றும் செயலியைப் பயன்படுத்துவதன் மூலம் நீங்கள் இந்தப் பயன்பாட்டு விதிமுறைகள் மற்றும் தனியுரிமைக் கொள்கைக்கு முழுமையாக இணங்குகிறீர்கள்.
+      </p>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        <strong>2. சட்டப்பூர்வப் பயன்பாடு:</strong> பயனர்கள் உருவாக்கும் QR குறியீடுகள் (UPI கட்டணங்கள், வணிக இணைப்புகள், தொடர்பு விவரங்கள்) அனைத்தும் சட்டப்பூர்வமான மற்றும் நேர்மையான நோக்கங்களுக்காக மட்டுமே பயன்படுத்தப்பட வேண்டும். மோசடி, தீங்கிழைக்கும் இணைப்புகள் (Phishing/Malware) அல்லது சட்டவிரோதச் செயல்களுக்கு இந்தக் கருவியைப் பயன்படுத்தக் கூடாது.
+      </p>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px;">
+        <strong>3. பரிவர்த்தனை உறுதிப்படுத்தல்:</strong> UPI அல்லது கட்டண QR குறியீடுகளை ஸ்கேன் செய்து பணம் செலுத்துவதற்கு முன்பு, பெறுபவரின் பெயர் மற்றும் தொகையை இருமுறை சரிபார்ப்பது பயனரின் முழுப் பொறுப்பாகும்.
+      </p>
+      <p style="font-size: 13.5px; color: #cbd5e1; margin-bottom: 16px;">
+        <strong>4. தொடர்பு விவரங்கள்:</strong> கூடுதல் விவரங்களுக்கு <a href="mailto:manofggodaz1009@gmail.com" style="color: #38bdf8; font-weight: 700;">manofggodaz1009@gmail.com</a> என்ற மின்னஞ்சலில் Antony Daniel அவர்களைத் தொடர்பு கொள்ளலாம்.
+      </p>
+
+      <div class="btn-row" style="justify-content: flex-start;">
+        <button class="btn btn-primary" onclick="switchTab('tabPrivacy', 'navSettings')">📜 தனியுரிமைக் கொள்கை (Privacy Policy)</button>
+        <button class="btn btn-secondary" onclick="switchTab('tabGenerator', 'navGenerator')">← முகப்புக்குத் திரும்பு</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ADSENSE HIGH-VALUE CONTENT GUIDE & FAQ SECTION
+       ========================================================= -->
+  <section aria-label="QR Code Generator Guide & FAQ" style="margin-top: 12px;">
+    <div class="card" style="line-height: 1.75; color: #cbd5e1;">
+      <div class="card-title">
+        <span style="color: var(--accent-secondary); font-size: 17px;">📘 இலவச QR குறியீடு உருவாக்கி — முழுமையான வழிகாட்டி &amp; பயன்கள் (User Guide &amp; FAQ)</span>
+      </div>
+      <p style="font-size: 13.5px; margin-bottom: 12px;">
+        <strong>QR Studio Pro (qrcodegeneratorfreet.netlify.app)</strong> என்பது தனிநபர்கள், சிறு மற்றும் பெரு வணிகர்கள், கடைகள், கல்வி நிறுவனங்கள் மற்றும் ஆன்மீக ஊழிய அமைப்புகளுக்காக உருவாக்கப்பட்ட அதிவேக இலவச ஆன்லைன் QR குறியீடு உருவாக்கி மற்றும் ஸ்கேனர் தளமாகும். எந்தவொரு கட்டணமும் இன்றி, பதிவு (Sign-up) செய்யாமலேயே உயர்தர HD QR குறியீடுகளை நொடியில் உருவாக்கிப் பதிவிறக்கம் செய்யலாம்.
+      </p>
+
+      <div class="org-grid" style="margin-bottom: 16px;">
+        <div class="org-feature-card">
+          <h4>💳 UPI கட்டண QR போஸ்டர்கள்</h4>
+          <p>GPay, PhonePe, Paytm மற்றும் அனைத்து BHIM UPI செயலிகளிலும் உடனடியாக ஸ்கேன் செய்து பணம் செலுத்தும் வகையில் உங்கள் UPI ID மற்றும் பெயருடன் கூடிய ராயல் கிரேடியன்ட் கட்டண போஸ்டர்களை உருவாக்கலாம்.</p>
+        </div>
+        <div class="org-feature-card">
+          <h4>📷 நேரடி கேமரா &amp; கேலரி ஸ்கேனர்</h4>
+          <p>தனியாக எந்த ஸ்கேனர் செயலியும் பதிவிறக்கம் செய்யாமல், உங்கள் மொபைல் கேமரா மூலமாகவோ அல்லது கேலரியில் உள்ள QR படங்களைத் தேர்ந்தெடுத்தோ உடனடியாகத் தகவல்களைப் படிக்கலாம்.</p>
+        </div>
+        <div class="org-feature-card">
+          <h4>🎨 தடையற்ற 3-அடுக்கு வடிவமைப்பு</h4>
+          <p>QR குறியீட்டின் மையத்தில் படங்களை வைத்து ஸ்கேனிங் பிழைகளை ஏற்படுத்தாமல், மேல் பகுதியில் தெளிவான லோகோவும், நடுவில் சுத்தமான QR கோடும், கீழே முழு விளக்க உரையும் அமையும் வகையில் வடிவமைக்கப்பட்டுள்ளது.</p>
+        </div>
+      </div>
+
+      <h4 style="color: #fbbf24; font-size: 14.5px; margin-bottom: 8px;">அடிக்கடி கேட்கப்படும் கேள்விகள் (Frequently Asked Questions):</h4>
+      <p style="font-size: 13px; margin-bottom: 8px;">
+        <strong>1. இதில் உருவாக்கப்படும் QR குறியீடுகள் காலாவதியாகுமா?</strong><br>
+        இல்லை. நீங்கள் உருவாக்கும் அனைத்து நிலையான (Static) QR குறியீடுகளும் வாழ்நாள் முழுவதும் இலவசமாகவும் எந்தக் காலாவதியும் இன்றியும் செயல்படும்.
+      </p>
+      <p style="font-size: 13px; margin-bottom: 8px;">
+        <strong>2. எனது UPI ID மற்றும் தனிப்பட்ட தகவல்கள் பாதுகாப்பானவையா?</strong><br>
+        100% பாதுகாப்பானவை. அனைத்து QR குறியீடுகளும் உங்கள் மொபைல் அல்லது கணினி பிரவுசருக்குள்ளேயே (Client-Side) உருவாக்கப்படுகின்றன; எமது சர்வர்களில் சேமிக்கப்படுவதில்லை.
+      </p>
+      <p style="font-size: 13px;">
+        <strong>3. அச்சிடுவதற்கு (Printing) ஏற்ற HD தரத்தில் பதிவிறக்கம் செய்ய முடியுமா?</strong><br>
+        ஆம், 1080px உயர்தர HD PNG வடிவில் உங்கள் கடை, ஆலயம் அல்லது விசிட்டிங் கார்டுகளில் அச்சிடுவதற்கு ஏற்றவாறு பதிவிறக்கம் செய்து கொள்ளலாம்.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer style="max-width:1100px; width:100%; margin: 10px auto 24px auto; padding: 16px 18px; text-align:center; border-top: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 12.5px;">
+  <div style="margin-bottom: 8px; font-weight: 700; color: #e2e8f0;">
+    கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries — Antony Daniel வழங்கும் அதிகாரப்பூர்வ QR Studio Pro
+  </div>
+  <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px; margin-bottom:8px;">
+    <a href="javascript:void(0)" onclick="switchTab('tabPrivacy', 'navSettings')" style="color:var(--accent-secondary); text-decoration:none; font-weight:600;">📜 தனியுரிமைக் கொள்கை (Privacy Policy)</a>
+    <span>•</span>
+    <a href="javascript:void(0)" onclick="switchTab('tabTerms', 'navSettings')" style="color:var(--accent-secondary); text-decoration:none; font-weight:600;">⚖️ விதிமுறைகள் (Terms &amp; Conditions)</a>
+    <span>•</span>
+    <a href="javascript:void(0)" onclick="switchTab('tabAbout', 'navSettings')" style="color:var(--accent-secondary); text-decoration:none; font-weight:600;">ℹ️ எங்களை பற்றி (About Us)</a>
+    <span>•</span>
+    <a href="mailto:manofggodaz1009@gmail.com" style="color:var(--accent-secondary); text-decoration:none; font-weight:600;">✉️ manofggodaz1009@gmail.com</a>
+  </div>
+</footer>
+
+<!-- FEEDBACK MODAL -->
+<div id="feedbackModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="feedback-modal-card">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+      <h3 style="font-size:18px; font-weight:800; color:#fff;">💬 உங்கள் கருத்துக்களை தெரிவிக்கவும்</h3>
+      <button onclick="closeFeedbackModal()" style="background:none; border:none; color:var(--text-secondary); font-size:20px; cursor:pointer;">✖</button>
+    </div>
+    <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.5;">
+      <strong style="color:#fff;">கிறிஸ்துவுக்குள் நம்பிக்கையான வாழ்க்கை Ministries</strong> — Antony Daniel வழங்கும் அதிகாரப்பூர்வ QR Studio Pro v6 குறித்த உங்கள் கருத்துக்களைப் பகிரவும்:
+    </p>
+
+    <div class="star-row" id="feedbackStars">
+      <button class="star-btn selected" onclick="setRating(1)">⭐</button>
+      <button class="star-btn selected" onclick="setRating(2)">⭐</button>
+      <button class="star-btn selected" onclick="setRating(3)">⭐</button>
+      <button class="star-btn selected" onclick="setRating(4)">⭐</button>
+      <button class="star-btn selected" onclick="setRating(5)">⭐</button>
+    </div>
+
+    <label>உங்கள் பெயர் (Your Name):</label>
+    <input type="text" id="fbUserName" placeholder="உங்கள் பெயரை உள்ளிடவும்...">
+
+    <label>உங்கள் கருத்து / ஆலோசனை (Your Feedback):</label>
+    <textarea id="fbUserMessage" rows="4" placeholder="செயலியைப் பற்றிய உங்கள் கருத்துக்களை இங்கே எழுதுங்கள்..."></textarea>
+
+    <div class="btn-row" style="margin-top:16px;">
+      <button class="feedback-btn" style="flex:1; justify-content:center;" onclick="submitFeedbackLocal()">
+        ✉️ கருத்துக்களை அனுப்பவும் (Send Feedback)
+      </button>
+      <button class="btn btn-secondary" onclick="closeFeedbackModal()">ரத்து (Close)</button>
+    </div>
+  </div>
+</div>
+
+<!-- BOTTOM 4-TAB NAVIGATION -->
+<nav class="bottom-nav" role="tablist" aria-label="முதன்மை வழிசெலுத்தல்">
+  <button class="nav-item" id="navScanner" onclick="switchTab('tabScanner', 'navScanner')">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7V5a2 2 0 012-2h2m10 0h2a2 2 0 012 2v2m0 10v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2M7 12h10"/></svg>
+    <span data-i18n="navScannerLabel">ஸ்கேனர் (Scanner)</span>
+  </button>
+  <button class="nav-item active" id="navGenerator" onclick="switchTab('tabGenerator', 'navGenerator')">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/></svg>
+    <span data-i18n="navGeneratorLabel">ஜெனரேட்டர் (250+)</span>
+  </button>
+  <button class="nav-item" id="navBatch" onclick="switchTab('tabBatch','navBatch')">
+    <span style="font-size:20px;">📦</span>
+    <span>Batch QR</span>
+  </button>
+  <button class="nav-item" id="navSettings" onclick="switchTab('tabSettings', 'navSettings')">
+    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+    <span data-i18n="navSettingsLabel">செட்டிங்ஸ் (Settings)</span>
+  </button>
+</nav>
+
+<script>
+const LANGUAGES_30 = [
+  { code: "ta", name: "தமிழ் (Tamil)" },
+  { code: "en", name: "English (ஆங்கிலம்)" },
+  { code: "hi", name: "हिन्दी (Hindi)" },
+  { code: "ml", name: "മലയാളം (Malayalam)" },
+  { code: "te", name: "తెలుగు (Telugu)" },
+  { code: "kn", name: "ಕನ್ನಡ (Kannada)" },
+  { code: "bn", name: "বাংলা (Bengali)" },
+  { code: "mr", name: "मराठी (Marathi)" },
+  { code: "gu", name: "ગુજરાતી (Gujarati)" },
+  { code: "pa", name: "ਪੰਜਾਬੀ (Punjabi)" },
+  { code: "or", name: "ଓଡ଼ିଆ (Odia)" },
+  { code: "as", name: "অসমীয়া (Assamese)" },
+  { code: "ur", name: "اردو (Urdu)" },
+  { code: "sa", name: "संस्कृतम् (Sanskrit)" },
+  { code: "ks", name: "कॉशुर (Kashmiri)" },
+  { code: "sd", name: "سنڌي (Sindhi)" },
+  { code: "ne", name: "नेपाली (Nepali)" },
+  { code: "kok", name: "कोंकणी (Konkani)" },
+  { code: "mni", name: "মৈতৈলোন্ (Manipuri)" },
+  { code: "doi", name: "डोगरी (Dogri)" },
+  { code: "mai", name: "मैथिली (Maithili)" },
+  { code: "sat", name: "ᱥᱟᱱᱛᱟᱲᱤ (Santali)" },
+  { code: "brx", name: "बर' (Bodo)" },
+  { code: "si", name: "සිංහල (Sinhala)" },
+  { code: "ar", name: "العربية (Arabic)" },
+  { code: "fr", name: "Français (French)" },
+  { code: "es", name: "Español (Spanish)" },
+  { code: "de", name: "Deutsch (German)" },
+  { code: "ja", name: "日本語 (Japanese)" },
+  { code: "ko", name: "한국어 (Korean)" }
+];
+
+const TRANSLATIONS = {
+  ta: {
+    aboutUsBtn: "எங்களை பற்றி",
+    shareFeedbackBtn: "உங்கள் கருத்துக்களை தெரிவிக்கவும்",
+    watchYoutubeBtn: "யூடியூபில் எங்களை பார்க்கவும் (Watch Us on YouTube)",
+    scannerHeading: "📷 நேரடி QR & Barcode ஸ்கேனர்",
+    startScanBtn: "▶ கேமரா ஸ்கேன் தொடங்கு",
+    stopScanBtn: "⏹ நிறுத்து",
+    galleryScanBtn: "🖼️ கேலரி படத்திலிருந்து ஸ்கேன்",
+    scannedResultLabel: "ஸ்கேன் செய்யப்பட்ட தகவல்:",
+    historyHeading: "🕒 ஸ்கேன் வரலாறு (Scan History)",
+    generatorHeading: "⚡ 250 கேட்டகிரி QR ஜெனரேட்டர்",
+    selectCategoryLabel: "தேர்ந்தெடுக்கப்பட்ட கேட்டகிரி (250 Categories):",
+    dynamicModeTitle: "🔄 டைனமிக் குறியீடு (Dynamic QR Mode)",
+    topLogoHeading: "🖼️ மேல் பகுதி பெரிய & தெளிவான லோகோ / போட்டோ",
+    uploadPhotoBtn: "📤 லோகோ / போட்டோ பதிவேற்று (HD Clear)",
+    bottomBannerHeading: "📝 கீழ் பகுதி வரம்பற்ற உரை (Bottom Unlimited Text)",
+    hexAiHeading: "🎨 முன்னணி & பின்னணி Hex Code + AI பரிந்துரை",
+    livePreviewHeading: "💎 நேரடி அல்டிமேட் பிரிவியூ (Live Preview)",
+    downloadPngBtn: "⬇️ முழு அட்டையை HD PNG-ஆக பதிவிறக்கு",
+    downloadAnimBtn: "✨ அனிமேட்டட் கார்டு சேமி",
+    navScannerLabel: "ஸ்கேனர் (Scanner)",
+    navGeneratorLabel: "ஜெனரேட்டர் (250+)",
+    navSettingsLabel: "செட்டிங்ஸ் (Settings)"
+  },
+  en: {
+    aboutUsBtn: "About Us",
+    shareFeedbackBtn: "Share Your Feedback",
+    watchYoutubeBtn: "Watch Us on YouTube",
+    scannerHeading: "📷 Live QR & Barcode Scanner",
+    startScanBtn: "▶ Start Camera Scan",
+    stopScanBtn: "⏹ Stop",
+    galleryScanBtn: "🖼️ Scan from Gallery Image",
+    scannedResultLabel: "Scanned Result:",
+    historyHeading: "🕒 Scan History",
+    generatorHeading: "⚡ 250 Categories QR Generator",
+    selectCategoryLabel: "Selected Category (250 Categories):",
+    dynamicModeTitle: "🔄 Dynamic QR Mode",
+    topLogoHeading: "🖼️ Top Large & Crystal-Clear Logo / Photo",
+    uploadPhotoBtn: "📤 Upload Logo / Photo (HD Clear)",
+    bottomBannerHeading: "📝 Bottom Unlimited Text Banner",
+    hexAiHeading: "🎨 Foreground & Background Hex Code + AI",
+    livePreviewHeading: "💎 Live Ultimate Preview",
+    downloadPngBtn: "⬇️ Download Full Card as HD PNG",
+    downloadAnimBtn: "✨ Save Animated Card",
+    navScannerLabel: "Scanner",
+    navGeneratorLabel: "Generator (250+)",
+    navSettingsLabel: "Settings"
+  }
+};
+
+function initLanguages() {
+  const headerSel = document.getElementById("languageSelector");
+  const settingsSel = document.getElementById("settingsLangSelect");
+  LANGUAGES_30.forEach(lang => {
+    headerSel.add(new Option(lang.name, lang.code));
+    settingsSel.add(new Option(lang.name, lang.code));
+  });
+  const savedLang = localStorage.getItem("omniqr_lang") || "ta";
+  changeLanguage(savedLang, false);
+}
+
+function changeLanguage(langCode, notify = true) {
+  document.getElementById("languageSelector").value = langCode;
+  document.getElementById("settingsLangSelect").value = langCode;
+  localStorage.setItem("omniqr_lang", langCode);
+
+  const dict = TRANSLATIONS[langCode] || TRANSLATIONS["en"];
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key]) el.textContent = dict[key];
+  });
+
+  if (notify) {
+    const langObj = LANGUAGES_30.find(l => l.code === langCode);
+    showToast(`மொழி மாற்றப்பட்டது: ${langObj ? langObj.name : langCode}`);
+  }
+}
+
+const CATEGORY_GROUPS = {
+  "Payments & Finance (25)": [
+    "UPI Universal Payment", "UPI Fixed Amount Pay", "UPI Merchant Dynamic", "IMPS Bank Transfer", "NEFT Account Info",
+    "RTGS Corporate Pay", "Crypto Bitcoin Wallet", "Crypto Ethereum Address", "Crypto USDT TRC20", "PayPal Me Link",
+    "Stripe Checkout Link", "Razorpay Payment Link", "Invoice Bill Pay", "EMI Installment Pay", "Donation / Charity Fund",
+    "Temple / Mosque / Church Offering", "Tip Jar / Service Tip", "Subscription Auto-Pay", "GST Tax Invoice", "POS Terminal Quick Pay",
+    "Credit Card Bill Link", "Loan Repayment Portal", "Mutual Fund SIP Link", "Insurance Premium Pay", "Split Bill Group Pay"
+  ],
+  "Business & Retail (30)": [
+    "Email ID QR", "Shop Digital Visiting Card", "Wholesale Price List", "Retail Product Tag", "Discount Coupon Code", "Flash Sale Offer",
+    "Loyalty Rewards Card", "Customer Feedback Form", "Google Business Review", "Shop Opening Hours", "Catalog PDF Link",
+    "Warranty Registration", "Product Authenticity Check", "Serial Number Tracker", "Batch & Expiry Info", "Warehouse Bin Location",
+    "B2B Quotation Link", "Franchise Inquiry", "Distributor Portal", "Showroom Virtual Tour", "Custom Order Form",
+    "Return & Refund Portal", "Delivery Tracking Link", "Store Wi-Fi Guest Access", "VIP Membership Pass", "Gift Voucher Redeem",
+    "Clearance Sale Banner", "Pre-Booking Reservation", "Trade Show Booth Info", "Dealer Locator Map", "Corporate Brochure"
+  ],
+  "Food & Hospitality (25)": [
+    "Restaurant Digital Menu", "Table Ordering QR", "Room Service Menu", "Hotel Check-In Express", "Hotel Wi-Fi Connect",
+    "Chef Special Dish Info", "Calorie & Nutrition Info", "Allergen Warning Guide", "Food Delivery Direct", "Catering Booking",
+    "Cafe Loyalty Stamp", "Bakery Pre-Order", "Takeaway Pickup Token", "Valet Parking Ticket", "Resort Activity Schedule",
+    "Spa & Wellness Menu", "Banquet Hall Booking", "Guest Feedback Survey", "Kitchen Hygiene Certificate", "Bar & Beverage Menu",
+    "Tiffin Subscription", "Cloud Kitchen Menu", "Buffet Timings & Price", "Event Catering Quote", "Hotel Checkout Bill"
+  ],
+  "Healthcare & Medical (25)": [
+    "Patient Health ID Card", "Emergency ICE Medical Info", "Blood Group & Allergy Tag", "Doctor Appointment Booking", "Hospital OPD Token",
+    "Lab Report Download", "E-Prescription Verify", "Pharmacy Medicine Info", "Dosage Reminder Schedule", "Vaccination Certificate",
+    "Ambulance Emergency Call", "Dental Clinic Checkup", "Eye Care Prescription", "Physiotherapy Exercise Video", "Ayurveda / Siddha Consultation",
+    "Health Insurance E-Card", "Organ Donor Pledge Card", "Telemedicine Video Call", "Diagnostic Center Map", "Medical Equipment Manual",
+    "First Aid Instructions", "Maternity Care Guide", "Pediatric Growth Chart", "Mental Health Helpline", "Blood Bank Donor Link"
+  ],
+  "Education & E-Learning (25)": [
+    "Student Digital ID", "Classroom Attendance QR", "Exam Hall Ticket", "Online Test / Quiz Link", "Study Notes PDF",
+    "Video Lecture Link", "Library Book ISBN", "Assignment Submission", "School Fee Payment", "College Admission Portal",
+    "Certificate Verification", "Alumni Network Join", "Science Lab Manual", "Timetable & Schedule", "Parent-Teacher Meeting",
+    "Scholarship Application", "E-Book Download", "Language Audio Guide", "Coding Repository GitHub", "Research Paper DOI",
+    "Workshop Registration", "Hostel Gate Pass", "Bus Route & Timing", "Sports Day Registration", "Career Counseling Link"
+  ],
+  "Social & Ministry (25)": [
+    "YouTube Channel Subscribe", "YouTube Ministry Video", "Church / Ministry Live Stream", "Daily Bible Verse / Devotional", "Prayer Request Form",
+    "WhatsApp Direct Chat", "WhatsApp Group Invite", "Telegram Channel / Group", "Instagram Profile", "Facebook Page Link",
+    "X (Twitter) Profile", "LinkedIn Professional", "Snapchat Add Friend", "Discord Server Invite", "Threads Profile",
+    "Spotify Podcast / Worship", "Apple Music Link", "Direct Phone Call", "Pre-filled SMS Message", "Pre-filled Email Compose",
+    "Zoom Prayer / Meeting", "Google Meet Link", "Microsoft Teams Call", "Viber / Signal Contact", "Linktree All-in-One Bio"
+  ],
+  "Travel, Transport & Geo (25)": [
+    "Google Maps Exact Pin", "GPS Latitude/Longitude", "Bus Ticket E-Pass", "Train PNR Status Link", "Flight Boarding Pass",
+    "Metro Smart Card Recharge", "Taxi / Auto Driver ID", "EV Charging Station Pay", "Parking Slot Timer", "Tourist Audio Guide",
+    "Museum Exhibit Info", "National Park Trail Map", "Luggage Lost & Found Tag", "Vehicle RC / Insurance Doc", "Toll Plaza Fastag Info",
+    "Bike / Car Rental Agreement", "Fuel Station Loyalty", "Ferry / Boat Schedule", "Airport Lounge Access", "Border / Visa Info Portal",
+    "Emergency Roadside Help", "Car Service History", "Fleet Driver Check-In", "Carpool Ride Share", "City Guide Offline Text"
+  ],
+  "Events & Entertainment (25)": [
+    "Wedding Invitation Card", "Wedding Location & RSVP", "Birthday Party Invite", "Concert / Show E-Ticket", "VIP Backstage Pass",
+    "Conference Speaker Bio", "Exhibition Stall Map", "Lucky Draw Entry", "Live Poll / Voting Link", "Photo Gallery Upload",
+    "Gospel Convention Pass", "Sports Match Ticket", "Marathon Runner Bib", "Festival Schedule", "Art Gallery Price Tag",
+    "Cinema Seat Ticket", "Youth Retreat Entry", "Charity Gala Pass", "Workshop Certificate", "Event Live Stream Link",
+    "Meetup Group RSVP", "Gaming Tournament ID", "Theme Park Wristband", "Book Launch Event", "New Year Watchnight Pass"
+  ],
+  "Real Estate & Smart Home (20)": [
+    "Property For Sale Listing", "House Rent / Lease Info", "360 Virtual Home Tour", "Apartment Visitor Gate Pass", "Society Maintenance Pay",
+    "Smart Home Wi-Fi Guest", "IoT Device Pairing Code", "Solar Panel Monitor", "Water Tank / Meter Reading", "Electrician / Plumber Contact",
+    "Home Appliance Warranty", "Security Guard Patrol Point", "Airbnb House Rules", "Smart Lock Temporary Key", "Garbage Collection Schedule",
+    "Community Notice Board", "Parking Sticker Permit", "Architect Blueprint Link", "Land Survey Patta Info", "Interior Design Catalog"
+  ],
+  "Tech, Security & Developer (25)": [
+    "Wi-Fi WPA/WPA2 Auto-Connect", "Wi-Fi Hidden Network", "vCard 3.0 Full Contact", "MeCard Quick Contact", "Calendar Event (iCal)",
+    "Plain Text Note", "Encrypted Secret Note", "JSON Data Payload", "XML Config Snippet", "SSH Public Key Share",
+    "App Store iOS Download", "Google Play Android App", "APK Direct Installer", "API Endpoint Webhook", "Server Status Page",
+    "2FA Authenticator Setup", "VPN Configuration Link", "Bluetooth Device Pair", "NFC Tag Backup Data", "PGP Encryption Key",
+    "Bug Report Submission", "Software License Key", "System Diagnostic Log", "Database Record ID", "Dynamic Short URL Redirect"
+  ]
+};
+
+let ALL_CATEGORIES = [];
+Object.entries(CATEGORY_GROUPS).forEach(([group, items]) => {
+  items.forEach(item => ALL_CATEGORIES.push({ group, name: item }));
+});
+document.getElementById("catCountBadge").textContent = `${ALL_CATEGORIES.length} Categories`;
+
+let activeGroupFilter = "ALL";
+let uploadedLogoDataUrl = null;
+let videoStream = null;
+let scanningActive = false;
+
+function initCategoryUI() {
+  const chipsContainer = document.getElementById("groupFilterChips");
+  const allChip = document.createElement("button");
+  allChip.className = "cat-chip active";
+  allChip.textContent = `அனைத்தும் (${ALL_CATEGORIES.length})`;
+  allChip.onclick = () => { activeGroupFilter = "ALL"; updateChipStyles(allChip); filterCategories(); };
+  chipsContainer.appendChild(allChip);
+
+  Object.keys(CATEGORY_GROUPS).forEach(groupName => {
+    const chip = document.createElement("button");
+    chip.className = "cat-chip";
+    chip.textContent = groupName;
+    chip.onclick = () => { activeGroupFilter = groupName; updateChipStyles(chip); filterCategories(); };
+    chipsContainer.appendChild(chip);
+  });
+  filterCategories(true);
+}
+
+function updateChipStyles(activeBtn) {
+  document.querySelectorAll(".cat-chip").forEach(c => c.classList.remove("active"));
+  activeBtn.classList.add("active");
+}
+
+function filterCategories(isInitial = false) {
+  const query = document.getElementById("categorySearchInput").value.toLowerCase().trim();
+  const select = document.getElementById("categorySelect");
+  select.innerHTML = "";
+  const filtered = ALL_CATEGORIES.filter(cat => {
+    const matchesGroup = activeGroupFilter === "ALL" || cat.group === activeGroupFilter;
+    const matchesQuery = cat.name.toLowerCase().includes(query) || cat.group.toLowerCase().includes(query);
+    return matchesGroup && matchesQuery;
+  });
+  filtered.forEach((cat, idx) => {
+    const opt = document.createElement("option");
+    opt.value = cat.name;
+    opt.textContent = `${idx + 1}. [${cat.group.split(" (")[0]}] — ${cat.name}`;
+    select.appendChild(opt);
+  });
+  if (!isInitial && filtered.length > 0) onCategoryChange();
+}
+
+function setHiddenEncodedPayload(payloadStr) {
+  const input = document.getElementById("qrDataInput");
+  if (input) input.dataset.encodedPayload = payloadStr || "";
+}
+
+function onCategoryChange() {
+  const selected = document.getElementById("categorySelect").value;
+  const label = document.getElementById("dynamicField1Label");
+  const input = document.getElementById("qrDataInput");
+  const extra = document.getElementById("extraFieldsContainer");
+  extra.innerHTML = "";
+  setHiddenEncodedPayload("");
+
+  if (selected.includes("UPI")) {
+    label.style.display = "none";
+    input.style.display = "none";
+    input.value = "";
+    extra.innerHTML = `
+      <label>✅ UPI ID * (எ.கா: name@okaxis / name@okhdfcbank):</label>
+      <input type="text" id="upiId" value="" placeholder="உங்கள் UPI ID-ஐ உள்ளிடவும்" oninput="buildUPIString()">
+      <label>பெறுபவர் பெயர் (Payee Name):</label>
+      <input type="text" id="upiName" value="Antony Daniel" oninput="buildUPIString()">
+      <label>தொகை (Amount ₹ - விருப்பம்):</label>
+      <input type="number" id="upiAmount" placeholder="எ.கா: 500" min="1" step="0.01" oninput="buildUPIString()">
+      <label>குறிப்பு (Note - விருப்பம்):</label>
+      <input type="text" id="upiNote" placeholder="எ.கா: Donation / Payment" oninput="buildUPIString()">
+      <p id="upiError" style="color:#f87171;font-size:13px;margin-top:6px"></p>
+    `;
+    buildUPIString();
+  } else if (selected.includes("Email")) {
+    label.style.display = "none";
+    input.style.display = "none";
+    input.value = "";
+    extra.innerHTML = `
+      <label>To Email ID *:</label>
+      <input type="email" id="emailTo" value="" placeholder="மின்னஞ்சல் முகவரியை உள்ளிடவும்" oninput="buildEmailString()">
+      <label>Subject (தலைப்பு):</label>
+      <input type="text" id="emailSubject" value="Hello" oninput="buildEmailString()">
+      <label>Message (செய்தி):</label>
+      <textarea id="emailBody" rows="2" oninput="buildEmailString()">Hi</textarea>
+      <p id="emailError" style="color:#f87171;font-size:13px;margin-top:6px"></p>
+    `;
+    buildEmailString();
+  } else if (selected.includes("Wi-Fi")) {
+    label.style.display = "block";
+    input.style.display = "block";
+    label.textContent = "Wi-Fi பெயர் (SSID):";
+    input.value = "MyHomeWiFi";
+    extra.innerHTML = `
+      <label>Wi-Fi கடவுச்சொல் (Password):</label>
+      <input type="text" id="wifiPass" value="" placeholder="Wi-Fi பாஸ்வேர்டு உள்ளிடவும்" oninput="updateWifiString()">
+    `;
+    updateWifiString();
+  } else if (selected.includes("WhatsApp")) {
+    label.style.display = "block";
+    input.style.display = "block";
+    label.textContent = "WhatsApp எண் (நாட்டுக் குறியீட்டுடன், எ.கா: 919876543210):";
+    input.value = "";
+  } else {
+    label.style.display = "block";
+    input.style.display = "block";
+    label.textContent = `${selected} — உள்ளடக்கத் தகவல் / URL:`;
+  }
+  generateQRPoster();
+}
+
+function isValidUPI(v){ return /^[a-zA-Z0-9._\-]{2,}@[a-zA-Z]{2,}$/.test((v||"").trim()); }
+function buildUPIString(){
+  var pa=(document.getElementById("upiId")?.value||"").trim();
+  var pn=(document.getElementById("upiName")?.value||"").trim()||"Antony Daniel";
+  var am=(document.getElementById("upiAmount")?.value||"").trim();
+  var tn=(document.getElementById("upiNote")?.value||"").trim();
+  var err=document.getElementById("upiError");
+  if(err) err.textContent = pa && !isValidUPI(pa) ? "❌ தவறான UPI ID! எ.கா: name@okaxis" : "";
+  if(!pa) { setHiddenEncodedPayload(""); generateQRPoster(); return ""; }
+  var url="upi://pay?pa="+encodeURIComponent(pa)+"&pn="+encodeURIComponent(pn)+"&cu=INR";
+  if(am && Number(am)>0) url += "&am="+Number(am).toFixed(2).replace(/\.00$/,"");
+  if(tn) url += "&tn="+encodeURIComponent(tn);
+  setHiddenEncodedPayload(url);
+  generateQRPoster();
+  return url;
+}
+
+function isValidEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((v||"").trim()); }
+function buildEmailString(){
+  var to=(document.getElementById("emailTo")?.value||"").trim();
+  var sub=(document.getElementById("emailSubject")?.value||"").trim();
+  var body=(document.getElementById("emailBody")?.value||"").trim();
+  var err=document.getElementById("emailError");
+  if(err) err.textContent = to && !isValidEmail(to) ? "❌ தவறான Email ID!" : "";
+  if(!to) { setHiddenEncodedPayload(""); generateQRPoster(); return ""; }
+  var url="mailto:"+encodeURIComponent(to)+"?subject="+encodeURIComponent(sub)+"&body="+encodeURIComponent(body);
+  setHiddenEncodedPayload(url);
+  generateQRPoster();
+  return url;
+}
+
+document.addEventListener("input",function(e){
+  if(e.target && e.target.id==="qrDataInput"){
+    var sel=document.getElementById("categorySelect")?.value||"";
+    var v=e.target.value.trim();
+    if(sel.includes("Wi-Fi")) updateWifiString();
+    else if(sel.includes("WhatsApp")){
+      var digits=v.replace(/[^0-9]/g,"");
+      setHiddenEncodedPayload(digits ? "https://wa.me/" + digits : v);
+      generateQRPoster();
+    } else setHiddenEncodedPayload("");
+  }
+});
+
+function updateWifiString() {
+  const ssid = (document.getElementById("qrDataInput")?.value || "MyHomeWiFi").trim();
+  const pass = (document.getElementById("wifiPass")?.value || "").trim();
+  setHiddenEncodedPayload(`WIFI:T:WPA;S:${ssid};P:${pass};;`);
+  generateQRPoster();
+}
+
+const AI_PALETTES = [
+  { name: "Royal Indigo", fg: "#1E1B4B", bg: "#EEF2FF", desc: "AI பரிந்துரை: தொழில்முறை மற்றும் கட்டண அட்டைகளுக்கு மிகத் துல்லியமான Contrast." },
+  { name: "Emerald Luxe", fg: "#064E3B", bg: "#ECFDF5", desc: "AI பரிந்துரை: நம்பிக்கை மற்றும் மருத்துவ/வணிக QR கோடுகளுக்கு ஏற்ற பசுமை வண்ணம்." },
+  { name: "Midnight Gold", fg: "#090D16", bg: "#FEF3C7", desc: "AI பரிந்துரை: பிரீமியம் தங்கப் பின்னணியில் அதிவேக ஸ்கேனிங் தரும் கருப்பு குறியீடு." },
+  { name: "Cyber Cyan", fg: "#0F172A", bg: "#E0F2FE", desc: "AI பரிந்துரை: டெக் மற்றும் டைனமிக் QR கோடுகளுக்கு நவீன நீல நிறக் கலவை." },
+  { name: "Crimson Velvet", fg: "#4C0519", bg: "#FFF1F2", desc: "AI பரிந்துரை: YouTube & Ministry அழைப்பிதழ்களுக்கு கவர்ச்சிகரமான வண்ணம்." },
+  { name: "Pure Classic", fg: "#000000", bg: "#FFFFFF", desc: "AI பரிந்துரை: 100% உலகளாவிய அனைத்து ஸ்கேனர்களுக்கும் ஏற்ற உச்சகட்ட தெளிவு." }
+];
+
+function renderAIPresets() {
+  const container = document.getElementById("aiPresetsContainer");
+  container.innerHTML = "";
+  AI_PALETTES.forEach(p => {
+    const btn = document.createElement("button");
+    btn.className = "ai-swatch-btn";
+    btn.innerHTML = `<span class="swatch-dots"><span style="background:${p.fg};"></span><span style="background:${p.bg}; margin-left:-4px;"></span></span><span>${p.name}</span>`;
+    btn.onclick = () => applyHexColors(p.fg, p.bg, p.desc);
+    container.appendChild(btn);
+  });
+}
+
+function generateAIPalette() {
+  const pick = AI_PALETTES[Math.floor(Math.random() * AI_PALETTES.length)];
+  applyHexColors(pick.fg, pick.bg, `✨ AI தேர்ந்தெடுத்தது (${pick.name}): ${pick.desc}`);
+  showToast(`AI வண்ணம் "${pick.name}" பயன்படுத்தப்பட்டது!`);
+}
+
+function applyHexColors(fg, bg, reasonText) {
+  document.getElementById("fgHexInput").value = fg.toUpperCase();
+  document.getElementById("fgColorPicker").value = fg;
+  document.getElementById("bgHexInput").value = bg.toUpperCase();
+  document.getElementById("bgColorPicker").value = bg;
+  if (reasonText) document.getElementById("aiSuggestionReason").textContent = reasonText;
+  generateQRPoster();
+}
+
+function syncHexFromPicker(type) {
+  document.getElementById(type === "fg" ? "fgHexInput" : "bgHexInput").value = document.getElementById(type === "fg" ? "fgColorPicker" : "bgColorPicker").value.toUpperCase();
+  generateQRPoster();
+}
+
+function syncPickerFromHex(type) {
+  const hexVal = document.getElementById(type === "fg" ? "fgHexInput" : "bgHexInput").value.trim();
+  if (/^#[0-9A-Fa-f]{6}$/.test(hexVal)) {
+    document.getElementById(type === "fg" ? "fgColorPicker" : "bgColorPicker").value = hexVal;
+    generateQRPoster();
+  }
+}
+
+function handleLogoUpload(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    uploadedLogoDataUrl = e.target.result;
+    const img = document.getElementById("posterLogoImg");
+    img.src = uploadedLogoDataUrl;
+    img.style.display = "block";
+    updateLogoSize();
+    showToast("பெரிய & தெளிவான படம் மேலே இணைக்கப்பட்டது!");
+  };
+  reader.readAsDataURL(file);
+}
+
+function removeUploadedLogo() {
+  uploadedLogoDataUrl = null;
+  const img = document.getElementById("posterLogoImg");
+  img.src = "";
+  img.style.display = "none";
+  document.getElementById("logoUploadInput").value = "";
+}
+
+function updateLogoSize() {
+  const size = document.getElementById("logoSizeSlider").value;
+  const img = document.getElementById("posterLogoImg");
+  const isCircle = document.getElementById("circleCropLogoToggle")?.checked;
+  img.style.width = size + "px";
+  img.style.height = isCircle ? size + "px" : "auto";
+  img.style.maxHeight = size + "px";
+  img.classList.toggle("circle-crop", !!isCircle);
+}
+
+const POSTER_GRADIENT_PRESETS = {
+  royal:     { g1: "#0f2547", g2: "#1e1b4b", g3: "#4c1130", accent: "#fbbf24", sub: "#ffffff" },
+  celestial: { g1: "#1e1035", g2: "#0f3d4c", g3: "#2b1055", accent: "#38bdf8", sub: "#f8fafc" },
+  emerald:   { g1: "#052e2b", g2: "#0f172a", g3: "#3b2608", accent: "#fbbf24", sub: "#ecfdf5" },
+  crimson:   { g1: "#3b0712", g2: "#1e1035", g3: "#090d16", accent: "#fda4af", sub: "#ffffff" }
+};
+
+function applyPosterGradientPreset() {
+  const p = POSTER_GRADIENT_PRESETS[document.getElementById("posterGradientPreset").value];
+  if (!p) return;
+  document.getElementById("gradColor1").value = p.g1; document.getElementById("gradHex1").value = p.g1.toUpperCase();
+  document.getElementById("gradColor2").value = p.g2; document.getElementById("gradHex2").value = p.g2.toUpperCase();
+  document.getElementById("gradColor3").value = p.g3; document.getElementById("gradHex3").value = p.g3.toUpperCase();
+  document.getElementById("posterAccentPicker").value = p.accent; document.getElementById("posterAccentHex").value = p.accent.toUpperCase();
+  document.getElementById("posterSubTextPicker").value = p.sub; document.getElementById("posterSubTextHex").value = p.sub.toUpperCase();
+  generateQRPoster();
+}
+
+function syncGradHex(idx) {
+  document.getElementById("gradHex" + idx).value = document.getElementById("gradColor" + idx).value.toUpperCase();
+  document.getElementById("posterGradientPreset").value = "custom";
+  generateQRPoster();
+}
+function syncGradPicker(idx) {
+  const val = document.getElementById("gradHex" + idx).value.trim();
+  if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
+    document.getElementById("gradColor" + idx).value = val;
+    document.getElementById("posterGradientPreset").value = "custom";
+    generateQRPoster();
+  }
+}
+function syncAccentHex() { document.getElementById("posterAccentHex").value = document.getElementById("posterAccentPicker").value.toUpperCase(); generateQRPoster(); }
+function syncAccentPicker() { const val = document.getElementById("posterAccentHex").value.trim(); if (/^#[0-9A-Fa-f]{6}$/.test(val)) { document.getElementById("posterAccentPicker").value = val; generateQRPoster(); } }
+function syncSubTextHex() { document.getElementById("posterSubTextHex").value = document.getElementById("posterSubTextPicker").value.toUpperCase(); generateQRPoster(); }
+function syncSubTextPicker() { const val = document.getElementById("posterSubTextHex").value.trim(); if (/^#[0-9A-Fa-f]{6}$/.test(val)) { document.getElementById("posterSubTextPicker").value = val; generateQRPoster(); } }
+
+function generateQRPoster() {
+  const _inpEl = document.getElementById("qrDataInput");
+  const rawData = (_inpEl.dataset.encodedPayload || _inpEl.value.trim()) || "https://qrcodegeneratorfreet.netlify.app/";
+  const isDynamic = document.getElementById("dynamicQrToggle").checked;
+  const fg = document.getElementById("fgHexInput").value.trim() || "#0F172A";
+  const bg = document.getElementById("bgHexInput").value.trim() || "#FFFFFF";
+
+  const useGradient = document.getElementById("enableGradientPoster")?.checked;
+  const gradBox = document.getElementById("gradientControlsBox");
+  if (gradBox) gradBox.style.display = useGradient ? "block" : "none";
+
+  const g1 = document.getElementById("gradHex1")?.value.trim() || "#0F2547";
+  const g2 = document.getElementById("gradHex2")?.value.trim() || "#1E1B4B";
+  const g3 = document.getElementById("gradHex3")?.value.trim() || "#4C1130";
+  const accentColor = document.getElementById("posterAccentHex")?.value.trim() || "#FBBF24";
+  const subTextColor = document.getElementById("posterSubTextHex")?.value.trim() || "#FFFFFF";
+  const showRays = document.getElementById("showOrnateRays")?.checked;
+  const ribbonTxt = document.getElementById("posterRibbonInput")?.value || "";
+
+  const card = document.getElementById("qrPosterCard");
+  const qrFrame = document.getElementById("qrCardFrameBox");
+  const raysEl = document.getElementById("posterRaysPreview");
+  const borderEl = document.getElementById("posterBorderPreview");
+  const ribbonEl = document.getElementById("posterRibbonPreview");
+
+  if (useGradient) {
+    card.style.background = `linear-gradient(155deg, ${g1} 0%, ${g2} 50%, ${g3} 100%)`;
+    card.style.color = subTextColor;
+    qrFrame.style.backgroundColor = bg;
+    qrFrame.classList.add("royal-framed");
+    qrFrame.style.borderColor = accentColor;
+    if (raysEl) raysEl.style.display = showRays ? "block" : "none";
+    if (borderEl) { borderEl.style.display = showRays ? "block" : "none"; borderEl.style.borderColor = accentColor; }
+    if (ribbonEl) {
+      ribbonEl.style.display = ribbonTxt.trim() ? "inline-block" : "none";
+      ribbonEl.textContent = ribbonTxt;
+      ribbonEl.style.background = accentColor;
+      ribbonEl.style.color = "#0f172a";
+    }
+  } else {
+    card.style.background = bg;
+    card.style.color = fg;
+    qrFrame.style.backgroundColor = "transparent";
+    qrFrame.classList.remove("royal-framed");
+    if (raysEl) raysEl.style.display = "none";
+    if (borderEl) borderEl.style.display = "none";
+    if (ribbonEl) ribbonEl.style.display = "none";
+  }
+
+  const topText = document.getElementById("topHeaderInput").value;
+  const topBadge = document.getElementById("posterTopText");
+  topBadge.textContent = topText;
+  topBadge.style.display = topText.trim() ? "inline-block" : "none";
+  topBadge.style.color = useGradient ? accentColor : fg;
+  topBadge.style.background = useGradient ? "rgba(0,0,0,0.35)" : "rgba(99, 102, 241, 0.1)";
+
+  const bottomTitleEl = document.getElementById("posterBottomTitle");
+  const bottomBodyEl = document.getElementById("posterBottomBody");
+  bottomTitleEl.textContent = document.getElementById("bottomTitleInput").value;
+  bottomBodyEl.textContent = document.getElementById("bottomTextInput").value;
+  bottomTitleEl.style.color = useGradient ? accentColor : fg;
+  bottomBodyEl.style.color = useGradient ? subTextColor : fg;
+
+  document.getElementById("dynamicBadgePreview").style.display = isDynamic ? "inline-block" : "none";
+
+  const qrContainer = document.getElementById("qrcodeContainer");
+  qrContainer.innerHTML = "";
+  new QRCode(qrContainer, {
+    text: rawData,
+    width: 240,
+    height: 240,
+    colorDark: fg,
+    colorLight: bg,
+    correctLevel: QRCode.CorrectLevel.H
+  });
+}
+
+function applyPosterAnimation() {
+  const anim = document.getElementById("animationSelect").value;
+  const card = document.getElementById("qrPosterCard");
+  card.classList.remove("anim-shimmer", "anim-pulse", "anim-neon", "anim-float");
+  if (anim !== "none") card.classList.add(anim);
+}
+
+function getSanitizedDownloadFileName(suffix = "") {
+  let rawName = (document.getElementById("qrDownloadFileName")?.value || "").trim() || "ChristHopeMinistries-QR";
+  return rawName.replace(/[\\/:*?"<>|]/g, "-").replace(/\s+/g, "-") + suffix + ".png";
+}
+
+function downloadPureQrOnly() {
+  const qrCanvas = document.querySelector("#qrcodeContainer canvas");
+  if (!qrCanvas) { showToast("முதலில் QR கோடை உருவாக்கவும்!"); return; }
+  const fileName = getSanitizedDownloadFileName("-QR-Only");
+  const link = document.createElement("a");
+  link.download = fileName;
+  link.href = qrCanvas.toDataURL("image/png");
+  link.click();
+  showToast(`"${fileName}" பதிவிறக்கம் செய்யப்பட்டது!`);
+}
+
+function downloadHighResPoster() {
+  const fg = document.getElementById("fgHexInput").value.trim() || "#0F172A";
+  const bg = document.getElementById("bgHexInput").value.trim() || "#FFFFFF";
+  const useGradient = document.getElementById("enableGradientPoster")?.checked;
+  const g1 = document.getElementById("gradHex1")?.value.trim() || "#0F2547";
+  const g2 = document.getElementById("gradHex2")?.value.trim() || "#1E1B4B";
+  const g3 = document.getElementById("gradHex3")?.value.trim() || "#4C1130";
+  const accentColor = document.getElementById("posterAccentHex")?.value.trim() || "#FBBF24";
+  const subTextColor = document.getElementById("posterSubTextHex")?.value.trim() || "#FFFFFF";
+  const showRays = document.getElementById("showOrnateRays")?.checked;
+  const ribbonTxt = (document.getElementById("posterRibbonInput")?.value || "").trim();
+  const isCircle = document.getElementById("circleCropLogoToggle")?.checked;
+
+  const topTitle = document.getElementById("topHeaderInput").value.trim();
+  const bottomTitle = document.getElementById("bottomTitleInput").value.trim();
+  const bottomBody = document.getElementById("bottomTextInput").value.trim();
+  const showTop = document.getElementById("toggleTopLogo").checked;
+  const showBottom = document.getElementById("toggleBottomBanner").checked;
+  const qrCanvas = document.querySelector("#qrcodeContainer canvas");
+
+  if (!qrCanvas) { showToast("முதலில் QR கோடை உருவாக்கவும்!"); return; }
+
+  const exportCanvas = document.createElement("canvas");
+  const ctx = exportCanvas.getContext("2d");
+  const width = 1080;
+  const padding = 76;
+
+  ctx.font = "500 30px sans-serif";
+  const bodyLines = [];
+  if (showBottom && bottomBody) {
+    bottomBody.split("\n").forEach(paragraph => {
+      const words = paragraph.split(" ");
+      let line = "";
+      words.forEach(w => {
+        const test = line + w + " ";
+        if (ctx.measureText(test).width > width - padding * 2 && line !== "") { bodyLines.push(line.trim()); line = w + " "; }
+        else line = test;
+      });
+      bodyLines.push(line.trim());
+    });
+  }
+
+  const logoImgEl = document.getElementById("posterLogoImg");
+  const hasLogoImg = showTop && uploadedLogoDataUrl && logoImgEl.complete;
+  let logoDrawW = 0, logoDrawH = 0;
+  if (hasLogoImg) {
+    const sliderVal = Number(document.getElementById("logoSizeSlider").value) * 1.45;
+    if (isCircle) { logoDrawW = Math.min(420, sliderVal); logoDrawH = logoDrawW; }
+    else { const ratio = logoImgEl.naturalHeight / (logoImgEl.naturalWidth || 1); logoDrawW = Math.min(width - padding * 2, sliderVal); logoDrawH = logoDrawW * ratio; }
+  }
+
+  let totalHeight = padding + 20;
+  if (showTop) { if (hasLogoImg) totalHeight += logoDrawH + 34; if (topTitle) totalHeight += 62; totalHeight += 16; }
+  if (useGradient && ribbonTxt) totalHeight += 66;
+  const qrSize = 540, qrCardPad = useGradient ? 36 : 0;
+  totalHeight += qrSize + qrCardPad * 2 + 34;
+  if (showBottom) { totalHeight += 40; if (bottomTitle) totalHeight += 54; totalHeight += bodyLines.length * 44; }
+  totalHeight += padding + 20;
+
+  exportCanvas.width = width;
+  exportCanvas.height = totalHeight;
+
+  if (useGradient) {
+    const bgGrad = ctx.createLinearGradient(0, 0, width, totalHeight);
+    bgGrad.addColorStop(0, g1); bgGrad.addColorStop(0.5, g2); bgGrad.addColorStop(1, g3);
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, width, totalHeight);
+    if (showRays) {
+      ctx.save();
+      ctx.strokeStyle = accentColor;
+      ctx.lineWidth = 4;
+      ctx.strokeRect(30, 30, width - 60, totalHeight - 60);
+      ctx.restore();
+    }
+  } else {
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, width, totalHeight);
+  }
+
+  let y = padding + 16;
+  if (showTop) {
+    if (hasLogoImg) {
+      if (isCircle) {
+        const cx = width / 2, cy = y + logoDrawH / 2, r = logoDrawW / 2;
+        ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+        const scale = Math.max((r * 2) / logoImgEl.naturalWidth, (r * 2) / logoImgEl.naturalHeight);
+        ctx.drawImage(logoImgEl, cx - (logoImgEl.naturalWidth * scale) / 2, cy - (logoImgEl.naturalHeight * scale) / 2, logoImgEl.naturalWidth * scale, logoImgEl.naturalHeight * scale);
+        ctx.restore();
+        ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.lineWidth = 8; ctx.strokeStyle = accentColor; ctx.stroke(); ctx.restore();
+      } else {
+        ctx.drawImage(logoImgEl, (width - logoDrawW) / 2, y, logoDrawW, logoDrawH);
+      }
+      y += logoDrawH + 34;
+    }
+    if (topTitle) {
+      ctx.fillStyle = useGradient ? accentColor : fg;
+      ctx.font = "800 38px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(topTitle, width / 2, y + 34, width - padding * 1.5);
+      y += 62;
+    }
+    y += 12;
+  }
+
+  if (useGradient && ribbonTxt) {
+    const ribW = Math.min(width - padding * 2, 780), ribH = 48, ribX = (width - ribW) / 2;
+    ctx.save(); ctx.fillStyle = accentColor; ctx.beginPath(); ctx.roundRect(ribX, y, ribW, ribH, 24); ctx.fill();
+    ctx.fillStyle = "#0f172a"; ctx.font = "800 22px sans-serif"; ctx.textAlign = "center";
+    ctx.fillText(ribbonTxt, width / 2, y + 32, ribW - 30); ctx.restore();
+    y += ribH + 26;
+  }
+
+  const boxSize = qrSize + qrCardPad * 2, boxX = (width - boxSize) / 2;
+  if (useGradient) {
+    ctx.save(); ctx.fillStyle = bg; ctx.beginPath(); ctx.roundRect(boxX, y, boxSize, boxSize, 28); ctx.fill();
+    ctx.lineWidth = 5; ctx.strokeStyle = accentColor; ctx.stroke(); ctx.restore();
+  }
+  ctx.drawImage(qrCanvas, boxX + qrCardPad, y + qrCardPad, qrSize, qrSize);
+  y += boxSize + 44;
+
+  if (showBottom) {
+    ctx.textAlign = "center";
+    if (bottomTitle) { ctx.fillStyle = useGradient ? accentColor : fg; ctx.font = "800 36px sans-serif"; ctx.fillText(bottomTitle, width / 2, y, width - padding * 1.5); y += 50; }
+    ctx.fillStyle = useGradient ? subTextColor : fg; ctx.font = "500 30px sans-serif";
+    bodyLines.forEach(line => { ctx.fillText(line, width / 2, y, width - padding * 1.5); y += 44; });
+  }
+
+  const fileName = getSanitizedDownloadFileName("");
+  const link = document.createElement("a");
+  link.download = fileName;
+  link.href = exportCanvas.toDataURL("image/png");
+  link.click();
+  showToast(`"${fileName}" HD PNG-ஆக பதிவிறக்கம் செய்யப்பட்டது!`);
+}
+
+function downloadAnimatedHTMLCard() {
+  const cardHTML = document.getElementById("qrPosterCard").outerHTML;
+  const standalone = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Animated QR Card</title><style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#090d16;font-family:sans-serif;padding:20px;}#qrPosterCard{width:100%;max-width:440px;border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden;box-shadow:0 25px 50px rgba(0,0,0,0.6);}.poster-top-logo-area{width:100%;margin-bottom:20px;display:flex;flex-direction:column;align-items:center;}#posterLogoImg{max-width:100%;border-radius:16px;object-fit:contain;}.poster-bottom-text-area{width:100%;margin-top:20px;padding-top:16px;border-top:2px dashed rgba(128,128,128,0.35);white-space:pre-wrap;line-height:1.55;}</style></head><body>${cardHTML}</body></html>`;
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([standalone], { type: "text/html" }));
+  a.download = "Animated-Dynamic-QR-Card.html";
+  a.click();
+}
+
+async function startCameraScanner() {
+  try {
+    const video = document.getElementById("scannerVideo");
+    videoStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" } });
+    video.srcObject = videoStream;
+    video.play();
+    scanningActive = true;
+    document.getElementById("scanLaser").style.display = "block";
+    document.getElementById("scannerStatusText").textContent = "● ஸ்கேன் செய்கிறது...";
+    requestAnimationFrame(tickScanner);
+  } catch (err) {
+    showToast("கேமரா அனுமதி கிடைக்கவில்லை. கேலரி படத்திலிருந்து ஸ்கேன் செய்யவும்.");
+  }
+}
+
+function stopCameraScanner() {
+  scanningActive = false;
+  document.getElementById("scanLaser").style.display = "none";
+  document.getElementById("scannerStatusText").textContent = "நிறுத்தப்பட்டது";
+  if (videoStream) { videoStream.getTracks().forEach(t => t.stop()); videoStream = null; }
+}
+
+function tickScanner() {
+  if (!scanningActive) return;
+  const video = document.getElementById("scannerVideo");
+  const canvas = document.getElementById("scannerCanvas");
+  if (video.readyState === video.HAVE_ENOUGH_DATA) {
+    canvas.width = video.videoWidth; canvas.height = video.videoHeight;
+    const ctx = canvas.getContext("2d");
+    ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+    const code = jsQR(imgData.data, imgData.width, imgData.height);
+    if (code && code.data) { handleDecodedQR(code.data); stopCameraScanner(); return; }
+  }
+  requestAnimationFrame(tickScanner);
+}
+
+function scanFromImageFile(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const img = new Image();
+    img.onload = function() {
+      const canvas = document.getElementById("scannerCanvas");
+      canvas.width = img.width; canvas.height = img.height;
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0);
+      const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+      const code = jsQR(imgData.data, imgData.width, imgData.height);
+      if (code && code.data) handleDecodedQR(code.data);
+      else showToast("இந்தப் படத்தில் QR கோடு கண்டறியப்படவில்லை.");
+    };
+    img.src = e.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+function handleDecodedQR(text) {
+  document.getElementById("scanResultBox").style.display = "block";
+  document.getElementById("scanResultText").textContent = text;
+  document.getElementById("openScanUrlBtn").style.display = /^https?:\/\//i.test(text) ? "inline-flex" : "none";
+  if (document.getElementById("toggleSaveHistory")?.checked) {
+    const hist = JSON.parse(localStorage.getItem("omniqr_history") || "[]");
+    hist.unshift({ text, time: new Date().toLocaleTimeString() });
+    localStorage.setItem("omniqr_history", JSON.stringify(hist.slice(0, 30)));
+    renderScanHistory();
+  }
+  showToast("QR கோடு வெற்றிகரமாக ஸ்கேன் செய்யப்பட்டது!");
+}
+
+function copyScanResult() { navigator.clipboard.writeText(document.getElementById("scanResultText").textContent); showToast("நகலெடுக்கப்பட்டது!"); }
+function openScannedUrl() {
+  const url = document.getElementById("scanResultText").textContent;
+  if (document.getElementById("toggleSafeUrl")?.checked && !confirm(`பாதுகாப்பு எச்சரிக்கை: இந்த இணைப்பைத் திறக்கலாமா?\n${url}`)) return;
+  window.open(url, "_blank");
+}
+
+function renderScanHistory() {
+  const list = document.getElementById("scanHistoryList");
+  const hist = JSON.parse(localStorage.getItem("omniqr_history") || "[]");
+  if (!hist.length) { list.innerHTML = `<p style="font-size:13px; color:var(--text-secondary);">இதுவரை எதுவும் ஸ்கேன் செய்யப்படவில்லை.</p>`; return; }
+  list.innerHTML = hist.map(item => `<div class="history-item"><div class="history-text">${item.text}</div><span style="font-size:11px; color:var(--text-secondary); white-space:nowrap;">${item.time}</span></div>`).join("");
+}
+
+function clearScanHistory() { localStorage.removeItem("omniqr_history"); renderScanHistory(); showToast("வரலாறு அழிக்கப்பட்டது."); }
+
+function applyVisibilityToggles() {
+  const showTop = document.getElementById("toggleTopLogo")?.checked !== false;
+  const showBottom = document.getElementById("toggleBottomBanner")?.checked !== false;
+  document.getElementById("posterTopArea").style.display = showTop ? "flex" : "none";
+  document.getElementById("posterBottomArea").style.display = showBottom ? "block" : "none";
+  saveAllSettings();
+}
+
+function saveAdConsent() {
+  const consent = document.getElementById("toggleAdConsent")?.checked !== false;
+  localStorage.setItem("omniqr_ad_consent", consent ? "granted" : "denied");
+  showToast(consent ? "✅ விளம்பர அனுமதி சேமிக்கப்பட்டது" : "ℹ️ விளம்பரத் தேர்வு புதுப்பிக்கப்பட்டது");
+}
+
+function saveAllSettings() {
+  localStorage.setItem("omniqr_settings", JSON.stringify({
+    topLogo: document.getElementById("toggleTopLogo")?.checked !== false,
+    bottomBanner: document.getElementById("toggleBottomBanner")?.checked !== false,
+    saveHistory: document.getElementById("toggleSaveHistory")?.checked !== false,
+    safeUrl: document.getElementById("toggleSafeUrl")?.checked !== false
+  }));
+}
+
+function loadSettingsOnBoot() {
+  const raw = localStorage.getItem("omniqr_settings");
+  if (raw) {
+    const s = JSON.parse(raw);
+    if (document.getElementById("toggleTopLogo")) document.getElementById("toggleTopLogo").checked = s.topLogo !== false;
+    if (document.getElementById("toggleBottomBanner")) document.getElementById("toggleBottomBanner").checked = s.bottomBanner !== false;
+    if (document.getElementById("toggleSaveHistory")) document.getElementById("toggleSaveHistory").checked = s.saveHistory !== false;
+    if (document.getElementById("toggleSafeUrl")) document.getElementById("toggleSafeUrl").checked = s.safeUrl !== false;
+  }
+  applyVisibilityToggles();
+}
+
+function switchTab(tabId, navId) {
+  document.querySelectorAll(".tab-view").forEach(v => {
+    const isTarget = v.id === tabId;
+    v.classList.toggle("active", isTarget);
+    v.setAttribute("aria-hidden", isTarget ? "false" : "true");
+  });
+  document.querySelectorAll(".nav-item").forEach(n => n.classList.toggle("active", n.id === navId));
+  if (tabId !== "tabScanner") stopCameraScanner();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.style.display = "block";
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => { t.style.display = "none"; }, 2600);
+}
+
+let selectedStarRating = 5;
+function openFeedbackModal() { document.getElementById("feedbackModal").classList.add("active"); }
+function closeFeedbackModal() { document.getElementById("feedbackModal").classList.remove("active"); }
+function setRating(n) {
+  selectedStarRating = n;
+  document.querySelectorAll("#feedbackStars .star-btn").forEach((btn, idx) => btn.classList.toggle("selected", idx < n));
+}
+
+function submitFeedbackLocal() {
+  var n = (document.getElementById("fbUserName")?.value || "").trim() || "பயனர்";
+  var m = (document.getElementById("fbUserMessage")?.value || "").trim();
+  if (!m) { showToast("தயவுசெய்து உங்கள் கருத்தை உள்ளிடவும்!"); return; }
+  var subject = encodeURIComponent("QR Studio Pro Feedback (" + (selectedStarRating || 5) + " Stars) - from " + n);
+  var body = encodeURIComponent("பெயர் (Name): " + n + "\nமதிப்பீடு (Rating): " + (selectedStarRating || 5) + "/5 ⭐\n\nகருத்து (Feedback):\n" + m);
+  window.location.href = "mailto:manofggodaz1009@gmail.com?subject=" + subject + "&body=" + body;
+  document.getElementById("fbUserMessage").value = "";
+  closeFeedbackModal();
+  showToast("✅ நன்றி! உங்கள் கருத்து மின்னஞ்சல் செயலி மூலம் அனுப்பப்படுகிறது.");
+}
+
+function makeBatchQR() {
+  var lines = (document.getElementById("batchInput")?.value || "").split("\n").map(s => s.trim()).filter(Boolean).slice(0, 20);
+  var grid = document.getElementById("batchGrid");
+  grid.innerHTML = "";
+  if (!lines.length) { showToast("குறைந்தது 1 வரி எழுதவும்"); return; }
+  lines.forEach(function(line, i) {
+    var wrap = document.createElement("div");
+    wrap.style.cssText = "background:#0f172a;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px;text-align:center";
+    var box = document.createElement("div");
+    wrap.appendChild(box);
+    var p = document.createElement("p");
+    p.style.cssText = "font-size:12px;margin-top:8px;word-break:break-all;color:#cbd5e1";
+    p.textContent = line;
+    wrap.appendChild(p);
+    grid.appendChild(wrap);
+    new QRCode(box, { text: line, width: 130, height: 130, colorDark: "#000000", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.M });
+  });
+  showToast("✅ " + lines.length + " QR உருவாக்கப்பட்டது");
+}
+function clearBatchQR() { document.getElementById("batchGrid").innerHTML = ""; document.getElementById("batchInput").value = ""; }
+
+window.addEventListener("DOMContentLoaded", () => {
+  initLanguages();
+  initCategoryUI();
+  renderAIPresets();
+  loadSettingsOnBoot();
+  renderScanHistory();
+  updateLogoSize();
+  generateQRPoster();
+});
+</script>
+</body>
+</html>
